@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Assistant — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="assistant">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">AI Assistant</h1>
+      <p class="page-subtitle">Tanya jawab seputar kesehatan dengan Gemini AI, DeepSeek AI, atau keduanya sekaligus — AI dibatasi hanya untuk topik kesehatan. Percakapan tersinkronisasi di semua perangkat Anda.</p>
+    </div>
+    <div class="page-header-actions">
+      <span class="badge" id="sync-badge"><span class="pulse-dot"></span> Realtime</span>
+    </div>
+  </div>
+
+  <div id="page-alert" class="mb-2"></div>
+
+  <div class="chat-layout">
+    <aside class="card chat-side">
+      <div class="card-head">
+        <h3>Percakapan</h3>
+        <div class="card-head-actions">
+          <button class="btn btn-primary btn-sm" id="new-chat" type="button"><span data-icon="plus"></span><span>Baru</span></button>
+        </div>
+      </div>
+      <div class="chat-side-list" id="conversation-list">
+        <div class="loading-block"><div class="spinner"></div><span>Memuat…</span></div>
+      </div>
+    </aside>
+
+    <section class="card chat-main">
+      <div class="chat-head">
+        <div style="min-width:0">
+          <div class="strong truncate" id="chat-title">Percakapan baru</div>
+          <div class="xsmall muted" id="chat-sub">Pilih provider lalu kirim pertanyaan pertama Anda</div>
+        </div>
+        <div class="provider-picker" id="provider-picker">
+          <button class="provider-pill gemini" type="button" data-provider="gemini"><span class="dot"></span>Gemini</button>
+          <button class="provider-pill deepseek" type="button" data-provider="deepseek"><span class="dot"></span>DeepSeek</button>
+          <button class="provider-pill active" type="button" data-provider="both"><span class="dot"></span>Both</button>
+        </div>
+      </div>
+
+      <div class="chat-body" id="chat-body"></div>
+      <div class="chat-hint" id="chat-hint"></div>
+
+      <div class="chat-compose">
+        <textarea id="chat-input" placeholder="Tulis pertanyaan Anda… (Enter kirim · Shift+Enter baris baru)" rows="1"></textarea>
+        <button class="btn btn-primary" id="send-btn" type="button">
+          <span data-icon="send"></span><span class="btn-label">Kirim</span>
+        </button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ai-assistant.js"></script>
+</body>
+</html>

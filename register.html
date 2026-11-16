@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daftar — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="register">
+<div class="auth-layout">
+  <aside class="auth-side">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-name">PakarSehat</span>
+        <span class="brand-sub">Sistem Pakar Diagnosis</span>
+      </span>
+    </a>
+    <div class="auth-side-content">
+      <h2>Buat akun gratis</h2>
+      <p>Satu akun untuk semua perangkat. Riwayat diagnosis, percakapan AI, dan preferensi tersimpan otomatis di Supabase.</p>
+      <ul class="auth-side-list">
+        <li><span class="tick">✓</span> Wizard diagnosis dengan pencarian &amp; filter gejala</li>
+        <li><span class="tick">✓</span> Analisis berdampingan Gemini AI &amp; DeepSeek AI</li>
+        <li><span class="tick">✓</span> Chat assistant dengan sinkronisasi realtime</li>
+        <li><span class="tick">✓</span> Dapat dipasang sebagai PWA di ponsel</li>
+      </ul>
+    </div>
+    <div class="auth-side-foot">Dengan mendaftar, Anda memahami bahwa aplikasi ini bersifat edukatif.</div>
+  </aside>
+
+  <main class="auth-panel">
+    <div class="auth-card">
+      <a class="auth-mobile-brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text"><span class="brand-name">PakarSehat</span></span>
+      </a>
+      <div class="auth-head">
+        <h1>Daftar akun baru</h1>
+        <p>Isi data berikut untuk mulai menggunakan sistem pakar.</p>
+      </div>
+      <div id="auth-alert" class="mb-2"></div>
+      <div id="success-panel" class="hidden"></div>
+      <form class="auth-form" id="register-form" novalidate>
+        <div class="field" id="field-name">
+          <label for="name">Nama lengkap</label>
+          <input class="input" type="text" id="name" name="name" autocomplete="name" placeholder="Nama Anda" required>
+          <span class="error-text">Nama minimal 2 karakter.</span>
+        </div>
+        <div class="field" id="field-email">
+          <label for="email">Email</label>
+          <input class="input" type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com" required>
+          <span class="error-text">Masukkan email yang valid.</span>
+        </div>
+        <div class="form-grid">
+          <div class="field" id="field-password">
+            <label for="password">Password</label>
+            <div class="input-group">
+              <input class="input" type="password" id="password" name="password" autocomplete="new-password" placeholder="Min. 6 karakter" required>
+              <button class="input-affix" type="button" id="toggle-password" aria-label="Tampilkan password"></button>
+            </div>
+            <span class="error-text">Password minimal 6 karakter.</span>
+          </div>
+          <div class="field" id="field-confirm">
+            <label for="confirm">Ulangi password</label>
+            <input class="input" type="password" id="confirm" name="confirm" autocomplete="new-password" placeholder="Ulangi password" required>
+            <span class="error-text">Password tidak sama.</span>
+          </div>
+        </div>
+        <label class="checkbox-line" id="terms-line">
+          <input type="checkbox" id="terms">
+          <span>Saya memahami bahwa hasil aplikasi ini bersifat edukatif dan bukan diagnosis medis final, serta tidak menggantikan pemeriksaan tenaga kesehatan profesional.</span>
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" id="submit-btn">
+          <span class="btn-label">Buat akun</span>
+          <span class="btn-spinner"></span>
+        </button>
+      </form>
+      <div class="auth-foot">
+        Sudah punya akun? <a href="login.html" id="login-link">Masuk</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script>
+(function () {
+  document.querySelectorAll(".brand-mark").forEach(function (m) {
+    m.innerHTML = UI.icon("pulse", 20);
+  });
+
+  var params = new URLSearchParams(location.search);
+  var next = params.get("next");
+  if (next && !/^https?:|^\/\//i.test(next)) {
+    document.getElementById("login-link").href = "login.html?next=" + encodeURIComponent(next);
+  }
+
+  Auth.redirectIfAuthed();
+
+  var form = document.getElementById("register-form");
+  var nameInput = document.getElementById("name");
+  var emailInput = document.getElementById("email");
+  var passwordInput = document.getElementById("password");
+  var confirmInput = document.getElementById("confirm");
+  var termsInput = document.getElementById("terms");
+  var submitBtn = document.getElementById("submit-btn");
+  var toggleBtn = document.getElementById("toggle-password");
+  var alertBox = document.getElementById("auth-alert");
+  var successPanel = document.getElementById("success-panel");
+
+  function syncToggle() {
+    var visible = passwordInput.type === "text";
+    toggleBtn.innerHTML = UI.icon(visible ? "eyeOff" : "eye", 17);
+    toggleBtn.setAttribute("aria-label", visible ? "Sembunyikan password" : "Tampilkan password");
+  }
+  toggleBtn.addEventListener("click", function () {
+    passwordInput.type = passwordInput.type === "password" ? "text" : "password";
+    syncToggle();
+  });
+  syncToggle();
+
+  function setError(fieldId, hasError) {
+    document.getElementById(fieldId).classList.toggle("has-error", hasError);
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    alertBox.innerHTML = "";
+    var name = nameInput.value.trim();
+    var email = emailInput.value.trim();
+    var password = passwordInput.value;
+    var confirm = confirmInput.value;
+
+    var nameOk = name.length >= 2;
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    var passOk = password.length >= 6;
+    var confirmOk = password === confirm;
+    setError("field-name", !nameOk);
+    setError("field-email", !emailOk);
+    setError("field-password", !passOk);
+    setError("field-confirm", !confirmOk);
+    if (!termsInput.checked) {
+      UI.toast("Centang pernyataan pemahaman terlebih dahulu.", "warning");
+      return;
+    }
+    if (!nameOk || !emailOk || !passOk || !confirmOk) return;
+
+    UI.buttonLoading(submitBtn, true);
+    Auth.register(name, email, password)
+      .then(function (data) {
+        UI.buttonLoading(submitBtn, false);
+        if (data.session) {
+          UI.toast("Akun dibuat. Mengalihkan ke dashboard…", "success", "Berhasil");
+          var target = new URLSearchParams(location.search).get("next");
+          if (!target || /^https?:|^\/\//i.test(target)) target = "dashboard.html";
+          location.replace(target);
+          return;
+        }
+        form.classList.add("hidden");
+        successPanel.classList.remove("hidden");
+        successPanel.innerHTML =
+          '<div class="alert success">' + UI.icon("mail", 19) +
+          "<div><div class=\"alert-title\">Akun berhasil dibuat</div>" +
+          "<div>Kami mengirim tautan verifikasi ke <strong>" + UI.escapeHtml(email) + "</strong>. " +
+          "Buka email tersebut untuk mengaktifkan akun, lalu masuk kembali.</div>" +
+          '<div class="mt-2"><a class="btn btn-primary btn-sm" href="login.html">Ke halaman masuk</a></div>' +
+          "</div></div>";
+      })
+      .catch(function (err) {
+        UI.buttonLoading(submitBtn, false);
+        alertBox.innerHTML = UI.alert("danger", "Pendaftaran gagal", UI.escapeHtml(err.message));
+      });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gejala — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="symptoms">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Daftar Gejala</h1>
+      <p class="page-subtitle">Telusuri gejala pada basis pengetahuan, lihat penyakit yang berhubungan, dan pilih gejala untuk langsung dipakai pada wizard diagnosis.</p>
+    </div>
+    <div class="page-header-actions">
+      <button class="btn btn-primary" id="continue-btn" disabled>
+        <span data-icon="play"></span><span>Gunakan di diagnosis</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="page-alert" class="mb-2"></div>
+
+  <section class="card mb-3">
+    <div class="card-body tight">
+      <div class="flex flex-wrap" style="gap:12px">
+        <div class="input-group grow" style="min-width:220px">
+          <input class="input" type="search" id="search" placeholder="Cari gejala…" aria-label="Cari gejala">
+          <span class="input-affix" style="cursor:default" data-icon="search"></span>
+        </div>
+        <div class="chip-row" id="status-chips">
+          <button class="chip active" data-status="all">Semua</button>
+          <button class="chip" data-status="selected">Terpilih</button>
+          <button class="chip" data-status="unselected">Belum dipilih</button>
+        </div>
+      </div>
+      <div class="chip-row mt-2" id="category-chips"></div>
+    </div>
+  </section>
+
+  <div id="selected-summary" class="mb-2"></div>
+
+  <div id="symptom-grid" class="symptom-grid"></div>
+  <div id="empty-state"></div>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/symptoms.js"></script>
+</body>
+</html>

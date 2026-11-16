@@ -1,0 +1,21 @@
+# PakarSehat — header hosting (Netlify / Cloudflare Pages memakai format ini)
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+# Service worker harus boleh mengontrol seluruh origin (scope "/")
+/pwa/service-worker.js
+  Service-Worker-Allowed: /
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/css/*
+  Cache-Control: public, max-age=3600
+
+/js/*
+  Cache-Control: public, max-age=3600
+
+/pwa/icons/*
+  Cache-Control: public, max-age=604800

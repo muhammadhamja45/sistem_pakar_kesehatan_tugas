@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pengaturan — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="settings">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Pengaturan</h1>
+      <p class="page-subtitle">Tema tampilan, provider AI default, dan pengelolaan sesi perangkat.</p>
+    </div>
+  </div>
+
+  <div id="page-alert" class="mb-2"></div>
+
+  <div class="grid grid-2">
+    <section class="card">
+      <div class="card-head"><h3>Tampilan</h3></div>
+      <div class="card-body">
+        <div class="stack-sm" id="theme-options">
+          <label class="list-row" style="cursor:pointer">
+            <input type="radio" name="theme" value="light" class="sr-only">
+            <span class="stat-ico" data-icon="sun"></span>
+            <div class="grow"><div class="row-title">Terang</div><div class="row-sub">Tema terang untuk penggunaan siang hari</div></div>
+            <span class="badge" data-check="light">Aktif</span>
+          </label>
+          <label class="list-row" style="cursor:pointer">
+            <input type="radio" name="theme" value="dark" class="sr-only">
+            <span class="stat-ico" data-icon="moon"></span>
+            <div class="grow"><div class="row-title">Gelap</div><div class="row-sub">Nyaman untuk mata saat malam</div></div>
+            <span class="badge" data-check="dark">Aktif</span>
+          </label>
+          <label class="list-row" style="cursor:pointer">
+            <input type="radio" name="theme" value="system" class="sr-only">
+            <span class="stat-ico" data-icon="monitor"></span>
+            <div class="grow"><div class="row-title">Ikuti sistem</div><div class="row-sub">Mengikuti pengaturan perangkat Anda</div></div>
+            <span class="badge" data-check="system">Aktif</span>
+          </label>
+        </div>
+        <div class="mt-2"><button class="btn btn-secondary btn-sm" id="theme-cycle" type="button"><span data-icon="refresh"></span><span>Ganti tema sekarang</span></button></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Preferensi AI</h3></div>
+      <div class="card-body">
+        <div class="field">
+          <label for="default-provider">Provider AI default untuk chat</label>
+          <select class="select" id="default-provider">
+            <option value="both">Both — Gemini + DeepSeek (berdampingan)</option>
+            <option value="gemini">Gemini saja</option>
+            <option value="deepseek">DeepSeek saja</option>
+          </select>
+          <span class="hint">Digunakan saat Anda membuka halaman AI Assistant. Sistem pakar tetap menjadi hasil utama.</span>
+        </div>
+        <button class="btn btn-primary" id="save-provider" type="button">
+          <span class="btn-label">Simpan preferensi</span>
+          <span class="btn-spinner"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Sesi & keamanan</h3></div>
+      <div class="card-body stack-sm">
+        <div class="list-row">
+          <span class="stat-ico blue" data-icon="lock"></span>
+          <div class="grow">
+            <div class="row-title">Keluar dari perangkat ini</div>
+            <div class="row-sub">Sesi di perangkat lain tetap aktif</div>
+          </div>
+          <button class="btn btn-secondary btn-sm" id="logout-here" type="button">Keluar</button>
+        </div>
+        <div class="list-row">
+          <span class="stat-ico red" data-icon="shield"></span>
+          <div class="grow">
+            <div class="row-title">Keluar dari semua perangkat</div>
+            <div class="row-sub">Mengakhiri semua sesi akun di seluruh perangkat</div>
+          </div>
+          <button class="btn btn-danger btn-sm" id="logout-all" type="button">Keluar semua</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Tentang aplikasi</h3></div>
+      <div class="card-body">
+        <dl class="detail-list">
+          <div class="detail-row"><dt>Aplikasi</dt><dd>PakarSehat — Sistem Pakar Diagnosis Penyakit</dd></div>
+          <div class="detail-row"><dt>Versi mesin pakar</dt><dd class="mono" id="engine-version">–</dd></div>
+          <div class="detail-row"><dt>Metode</dt><dd>Rule-based forward chaining + weighted certainty + prior profil pasien</dd></div>
+          <div class="detail-row"><dt>Dataset</dt><dd>Kaggle — Disease Symptoms and Patient Profile Dataset</dd></div>
+          <div class="detail-row"><dt>Teknologi</dt><dd>HTML5 · CSS3 · Vanilla JavaScript · Supabase (Auth, Database, Realtime, Edge Functions)</dd></div>
+          <div class="detail-row"><dt>Kontak</dt><dd>—</dd></div>
+        </dl>
+        <div class="disclaimer-box mt-2">Aplikasi edukatif. Hasil diagnosis bukan diagnosis medis final.</div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

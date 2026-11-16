@@ -1,0 +1,64 @@
+{
+  "id": "/",
+  "name": "PakarSehat — Sistem Pakar Diagnosis Penyakit",
+  "short_name": "PakarSehat",
+  "description": "Sistem pakar diagnosis penyakit berbasis gejala dengan forward chaining, dilengkapi analisis Gemini AI dan DeepSeek AI. Edukatif, bukan pengganti dokter.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "../index.html?source=pwa",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f2ec",
+  "theme_color": "#0f5c4a",
+  "categories": ["health", "medical", "education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mulai diagnosis",
+      "short_name": "Diagnosis",
+      "description": "Buka wizard diagnosis sistem pakar",
+      "url": "../diagnosis.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI Assistant",
+      "short_name": "Asisten",
+      "description": "Chat dengan Gemini dan DeepSeek",
+      "url": "../assistant.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Riwayat diagnosis",
+      "short_name": "Riwayat",
+      "description": "Lihat riwayat diagnosis Anda",
+      "url": "../history.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

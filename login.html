@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masuk — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="login">
+<div class="auth-layout">
+  <aside class="auth-side">
+    <a class="brand" href="index.html">
+      <span class="brand-mark side-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-name">PakarSehat</span>
+        <span class="brand-sub">Sistem Pakar Diagnosis</span>
+      </span>
+    </a>
+    <div class="auth-side-content">
+      <h2>Selamat datang kembali</h2>
+      <p>Lanjutkan riwayat diagnosis dan percakapan AI Anda — semuanya tersinkronisasi di seluruh perangkat melalui akun Supabase Anda.</p>
+      <ul class="auth-side-list">
+        <li><span class="tick">✓</span> Sistem pakar forward chaining sebagai hasil utama</li>
+        <li><span class="tick">✓</span> Analisis terpisah dari Gemini AI dan DeepSeek AI</li>
+        <li><span class="tick">✓</span> Riwayat, chat, dan preferensi tersimpan aman dengan RLS</li>
+      </ul>
+    </div>
+    <div class="auth-side-foot">Aplikasi edukatif — bukan pengganti diagnosis medis profesional.</div>
+  </aside>
+
+  <main class="auth-panel">
+    <div class="auth-card">
+      <a class="auth-mobile-brand" href="index.html">
+        <span class="brand-mark mobile-mark" aria-hidden="true"></span>
+        <span class="brand-text"><span class="brand-name">PakarSehat</span></span>
+      </a>
+      <div class="auth-head">
+        <h1>Masuk ke akun Anda</h1>
+        <p>Gunakan email dan password yang terdaftar.</p>
+      </div>
+      <div id="auth-alert" class="mb-2"></div>
+      <form class="auth-form" id="login-form" novalidate>
+        <div class="field" id="field-email">
+          <label for="email">Email</label>
+          <input class="input" type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com" required>
+          <span class="error-text">Masukkan email yang valid.</span>
+        </div>
+        <div class="field" id="field-password">
+          <label for="password">Password</label>
+          <div class="input-group">
+            <input class="input" type="password" id="password" name="password" autocomplete="current-password" placeholder="Password Anda" required>
+            <button class="input-affix" type="button" id="toggle-password" aria-label="Tampilkan password"></button>
+          </div>
+          <span class="error-text">Password minimal 6 karakter.</span>
+        </div>
+        <div class="link-row">
+          <label class="checkbox-line">
+            <input type="checkbox" id="show-password"> Tampilkan password
+          </label>
+          <a href="forgot-password.html">Lupa password?</a>
+        </div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" id="submit-btn">
+          <span class="btn-label">Masuk</span>
+          <span class="btn-spinner"></span>
+        </button>
+      </form>
+      <div class="auth-foot">
+        Belum punya akun? <a href="register.html" id="register-link">Daftar sekarang</a>
+      </div>
+      <div class="disclaimer-box mt-3" style="font-size:0.76rem">
+        Aplikasi ini bersifat edukatif dan tidak menggantikan diagnosis medis profesional.
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script>
+(function () {
+  document.querySelectorAll(".brand-mark").forEach(function (m) {
+    m.innerHTML = UI.icon("pulse", 20);
+  });
+
+  var params = new URLSearchParams(location.search);
+  var next = params.get("next");
+  if (next && !/^https?:|^\/\//i.test(next)) {
+    document.getElementById("register-link").href = "register.html?next=" + encodeURIComponent(next);
+  }
+
+  Auth.redirectIfAuthed();
+
+  var form = document.getElementById("login-form");
+  var emailInput = document.getElementById("email");
+  var passwordInput = document.getElementById("password");
+  var submitBtn = document.getElementById("submit-btn");
+  var toggleBtn = document.getElementById("toggle-password");
+  var showCheck = document.getElementById("show-password");
+  var alertBox = document.getElementById("auth-alert");
+
+  function syncToggle() {
+    var visible = passwordInput.type === "text";
+    toggleBtn.innerHTML = UI.icon(visible ? "eyeOff" : "eye", 17);
+    toggleBtn.setAttribute("aria-label", visible ? "Sembunyikan password" : "Tampilkan password");
+    showCheck.checked = visible;
+  }
+  function togglePassword() {
+    passwordInput.type = passwordInput.type === "password" ? "text" : "password";
+    syncToggle();
+  }
+  toggleBtn.addEventListener("click", togglePassword);
+  showCheck.addEventListener("change", togglePassword);
+  syncToggle();
+
+  function setError(fieldId, hasError) {
+    document.getElementById(fieldId).classList.toggle("has-error", hasError);
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    alertBox.innerHTML = "";
+    var email = emailInput.value.trim();
+    var password = passwordInput.value;
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    var passOk = password.length >= 6;
+    setError("field-email", !emailOk);
+    setError("field-password", !passOk);
+    if (!emailOk || !passOk) return;
+
+    UI.buttonLoading(submitBtn, true);
+    Auth.login(email, password)
+      .then(function () {
+        UI.toast("Berhasil masuk. Mengalihkan…", "success", "Selamat datang");
+        var target = new URLSearchParams(location.search).get("next");
+        if (!target || /^https?:|^\/\//i.test(target)) target = "dashboard.html";
+        location.replace(target);
+      })
+      .catch(function (err) {
+        UI.buttonLoading(submitBtn, false);
+        alertBox.innerHTML = UI.alert("danger", "Gagal masuk", UI.escapeHtml(err.message));
+      });
+  });
+})();
+</script>
+</body>
+</html>

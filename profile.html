@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Profil — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="profile">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Profil</h1>
+      <p class="page-subtitle">Kelola identitas akun dan keamanan Anda.</p>
+    </div>
+  </div>
+
+  <div class="grid grid-2">
+    <section class="card">
+      <div class="card-body">
+        <div class="flex" style="gap:18px">
+          <span class="avatar lg" id="avatar">–</span>
+          <div class="grow">
+            <div class="strong" style="font-size:1.2rem" id="profile-name">–</div>
+            <div class="muted small" id="profile-email">–</div>
+            <div class="mt-1" id="profile-badges"></div>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <dl class="detail-list" id="account-info">
+          <div class="detail-row"><dt>ID pengguna</dt><dd class="mono small" id="user-id">–</dd></div>
+          <div class="detail-row"><dt>Terdaftar sejak</dt><dd id="created-at">–</dd></div>
+          <div class="detail-row"><dt>Terakhir diperbarui</dt><dd id="updated-at">–</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Ubah profil</h3></div>
+      <div class="card-body">
+        <form id="profile-form" novalidate>
+          <div class="field" id="field-name">
+            <label for="full-name">Nama lengkap</label>
+            <input class="input" type="text" id="full-name" autocomplete="name" placeholder="Nama Anda">
+            <span class="error-text">Nama minimal 2 karakter.</span>
+          </div>
+          <div class="field">
+            <label for="email-display">Email</label>
+            <input class="input" type="email" id="email-display" disabled>
+            <span class="hint">Email terhubung dengan Supabase Auth dan tidak dapat diubah dari halaman ini.</span>
+          </div>
+          <button class="btn btn-primary" type="submit" id="save-profile">
+            <span class="btn-label">Simpan perubahan</span>
+            <span class="btn-spinner"></span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Ubah password</h3></div>
+      <div class="card-body">
+        <form id="password-form" novalidate>
+          <div class="field" id="field-new-pass">
+            <label for="new-password">Password baru</label>
+            <div class="input-group">
+              <input class="input" type="password" id="new-password" autocomplete="new-password" placeholder="Min. 6 karakter">
+              <button class="input-affix" type="button" id="toggle-new" aria-label="Tampilkan password"></button>
+            </div>
+            <span class="error-text">Password minimal 6 karakter.</span>
+          </div>
+          <div class="field" id="field-confirm-pass">
+            <label for="confirm-password">Ulangi password baru</label>
+            <input class="input" type="password" id="confirm-password" autocomplete="new-password" placeholder="Ulangi password">
+            <span class="error-text">Password tidak sama.</span>
+          </div>
+          <button class="btn btn-primary" type="submit" id="save-password">
+            <span class="btn-label">Perbarui password</span>
+            <span class="btn-spinner"></span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h3>Privasi & keamanan data</h3></div>
+      <div class="card-body">
+        <div class="alert info">
+          <span data-icon="shield"></span>
+          <div>Data Anda dilindungi Row Level Security: hanya akun Anda yang dapat membaca riwayat diagnosis, percakapan AI, dan preferensi. API key Gemini/DeepSeek tidak pernah tersimpan di browser — semua permintaan AI melewati Supabase Edge Functions.</div>
+        </div>
+        <div class="alert warning mt-2">
+          <span data-icon="alertTriangle"></span>
+          <div>Hasil aplikasi bersifat edukatif dan bukan diagnosis medis. Jangan menunda pemeriksaan profesional karena informasi dari aplikasi ini.</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>

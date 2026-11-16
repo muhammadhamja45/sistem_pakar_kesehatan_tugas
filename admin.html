@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin Panel — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="admin">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Admin Panel</h1>
+      <p class="page-subtitle">Kelola basis pengetahuan, bobot rule, penggunaan AI, dan import dataset. Hanya admin yang dapat mengakses halaman ini.</p>
+    </div>
+    <div class="page-header-actions">
+      <button class="btn btn-secondary" id="refresh-all" type="button"><span data-icon="refresh"></span><span>Muat ulang</span></button>
+    </div>
+  </div>
+
+  <div id="page-alert" class="mb-2"></div>
+
+  <div class="tabs" id="admin-tabs">
+    <button class="tab active" data-tab="stats" type="button"><span data-icon="chart"></span>Statistik</button>
+    <button class="tab" data-tab="diseases" type="button"><span data-icon="book"></span>Penyakit</button>
+    <button class="tab" data-tab="symptoms" type="button"><span data-icon="thermometer"></span>Gejala</button>
+    <button class="tab" data-tab="relations" type="button"><span data-icon="target"></span>Relasi &amp; Bobot</button>
+    <button class="tab" data-tab="usage" type="button"><span data-icon="zap"></span>Penggunaan AI</button>
+    <button class="tab" data-tab="import" type="button"><span data-icon="upload"></span>Import Dataset</button>
+  </div>
+
+  <div class="tab-panel active" id="tab-stats"></div>
+  <div class="tab-panel" id="tab-diseases"></div>
+  <div class="tab-panel" id="tab-symptoms"></div>
+  <div class="tab-panel" id="tab-relations"></div>
+  <div class="tab-panel" id="tab-usage"></div>
+  <div class="tab-panel" id="tab-import"></div>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

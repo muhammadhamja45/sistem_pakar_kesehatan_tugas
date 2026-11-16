@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diagnosis — PakarSehat</title>
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body class="app-body" data-page="diagnosis">
+<main class="page" id="page-content">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Diagnosis</h1>
+      <p class="page-subtitle">Pilih profil dan gejala, jalankan sistem pakar, lalu minta analisis Gemini AI dan DeepSeek AI.</p>
+    </div>
+    <div class="page-header-actions">
+      <button class="btn btn-ghost" id="reset-wizard"><span data-icon="refresh"></span><span>Mulai ulang</span></button>
+    </div>
+  </div>
+
+  <div class="wizard-steps" id="wizard-steps">
+    <button class="wizard-step active" data-step="1" type="button">
+      <span class="num">1</span><span class="step-label">Profil pasien</span>
+    </button>
+    <button class="wizard-step" data-step="2" type="button">
+      <span class="num">2</span><span class="step-label">Pilih gejala</span>
+    </button>
+    <button class="wizard-step" data-step="3" type="button">
+      <span class="num">3</span><span class="step-label">Hasil &amp; analisis AI</span>
+    </button>
+  </div>
+
+  <div id="page-alert" class="mb-2"></div>
+
+  <section class="wizard-panel active" id="panel-1">
+    <div class="card">
+      <div class="card-head">
+        <h3>Profil pasien</h3>
+        <div class="card-head-actions"><span class="small muted">Semua kolom opsional</span></div>
+      </div>
+      <div class="card-body">
+        <div class="form-grid">
+          <div class="field">
+            <label for="age">Usia (tahun)</label>
+            <input class="input" type="number" id="age" min="1" max="120" placeholder="cth. 35">
+          </div>
+          <div class="field">
+            <label for="gender">Jenis kelamin</label>
+            <select class="select" id="gender">
+              <option value="">— Tidak diisi —</option>
+              <option value="male">Laki-laki</option>
+              <option value="female">Perempuan</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="weight">Berat badan (kg)</label>
+            <input class="input" type="number" id="weight" min="1" max="400" placeholder="cth. 68">
+          </div>
+          <div class="field">
+            <label for="height">Tinggi badan (cm)</label>
+            <input class="input" type="number" id="height" min="30" max="250" placeholder="cth. 170">
+          </div>
+        </div>
+        <div class="alert info mt-2">
+          <span data-icon="info"></span>
+          <div>Usia dan jenis kelamin membantu menyesuaikan skor sistem pakar terhadap pola dataset serta melengkapi konteks analisis AI. Data ini tersimpan bersama riwayat diagnosis Anda dan tidak dibagikan ke pihak lain.</div>
+        </div>
+        <div class="wizard-actions">
+          <span class="spacer"></span>
+          <button class="btn btn-primary btn-lg" id="to-step-2"><span class="btn-label">Lanjut pilih gejala</span><span data-icon="chevronRight"></span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wizard-panel" id="panel-2">
+    <div class="card mb-3">
+      <div class="card-body tight">
+        <div class="flex flex-wrap" style="gap:12px">
+          <div class="input-group grow" style="min-width:220px">
+            <input class="input" type="search" id="symptom-search" placeholder="Cari gejala…" aria-label="Cari gejala">
+            <span class="input-affix" style="cursor:default" data-icon="search"></span>
+          </div>
+          <div class="chip-row" id="symptom-status-chips">
+            <button class="chip active" data-status="all" type="button">Semua</button>
+            <button class="chip" data-status="selected" type="button">Terpilih</button>
+            <button class="chip" data-status="unselected" type="button">Belum dipilih</button>
+          </div>
+        </div>
+        <div class="chip-row mt-2" id="symptom-category-chips"></div>
+      </div>
+    </div>
+
+    <div id="pick-summary" class="mb-2"></div>
+    <div id="symptom-grid" class="symptom-grid"></div>
+    <div id="symptom-empty"></div>
+
+    <div class="wizard-actions">
+      <button class="btn btn-secondary" id="to-step-1"><span data-icon="chevronLeft"></span><span>Kembali</span></button>
+      <span class="spacer"></span>
+      <button class="btn btn-primary btn-lg" id="run-engine" disabled>
+        <span class="btn-label">Jalankan sistem pakar</span><span data-icon="play"></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="wizard-panel" id="panel-3">
+    <div id="result-root"></div>
+  </section>
+</main>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/expert-system.js"></script>
+<script src="js/diagnosis.js"></script>
+</body>
+</html>

@@ -1,0 +1,3113 @@
+{
+  "generated_at": "2026-10-06T04:43:24.959Z",
+  "model": "deepseek-chat",
+  "level_weights": {
+    "utama": 0.85,
+    "sering": 0.65,
+    "kadang": 0.45
+  },
+  "diseases": {
+    "Acne": [
+      {
+        "code": "Skin Sores",
+        "level": "utama"
+      },
+      {
+        "code": "Rash",
+        "level": "sering"
+      },
+      {
+        "code": "Itching",
+        "level": "kadang"
+      }
+    ],
+    "Allergic Rhinitis": [
+      {
+        "code": "Sneezing",
+        "level": "utama"
+      },
+      {
+        "code": "Runny Nose",
+        "level": "utama"
+      },
+      {
+        "code": "Nasal Congestion",
+        "level": "utama"
+      },
+      {
+        "code": "Itching",
+        "level": "sering"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "sering"
+      },
+      {
+        "code": "Cough",
+        "level": "kadang"
+      }
+    ],
+    "Alzheimer's Disease": [
+      {
+        "code": "Memory Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "utama"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      },
+      {
+        "code": "Hallucinations",
+        "level": "kadang"
+      }
+    ],
+    "Anemia": [
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Pale Skin",
+        "level": "utama"
+      },
+      {
+        "code": "Dizziness",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "kadang"
+      }
+    ],
+    "Anxiety Disorders": [
+      {
+        "code": "Anxiety",
+        "level": "utama"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Excessive Sweating",
+        "level": "kadang"
+      },
+      {
+        "code": "Tremor",
+        "level": "kadang"
+      }
+    ],
+    "Appendicitis": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      }
+    ],
+    "Asthma": [
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Wheezing",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Excessive Phlegm",
+        "level": "kadang"
+      }
+    ],
+    "Atherosclerosis": [
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "One-sided Weakness",
+        "level": "kadang"
+      },
+      {
+        "code": "Confusion",
+        "level": "kadang"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "kadang"
+      }
+    ],
+    "Autism Spectrum Disorder (ASD)": [
+      {
+        "code": "Developmental Delay",
+        "level": "utama"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "kadang"
+      }
+    ],
+    "Bipolar Disorder": [
+      {
+        "code": "Low Mood",
+        "level": "utama"
+      },
+      {
+        "code": "Irritability",
+        "level": "utama"
+      },
+      {
+        "code": "Insomnia",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Hallucinations",
+        "level": "kadang"
+      }
+    ],
+    "Bladder Cancer": [
+      {
+        "code": "Blood in Urine",
+        "level": "utama"
+      },
+      {
+        "code": "Painful Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Pelvic Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Flank Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Brain Tumor": [
+      {
+        "code": "Headache",
+        "level": "utama"
+      },
+      {
+        "code": "Seizure",
+        "level": "sering"
+      },
+      {
+        "code": "One-sided Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "sering"
+      },
+      {
+        "code": "Memory Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Confusion",
+        "level": "kadang"
+      },
+      {
+        "code": "Nausea",
+        "level": "kadang"
+      }
+    ],
+    "Breast Cancer": [
+      {
+        "code": "Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "kadang"
+      }
+    ],
+    "Bronchitis": [
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Excessive Phlegm",
+        "level": "utama"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Wheezing",
+        "level": "sering"
+      },
+      {
+        "code": "Sore Throat",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Cataracts": [
+      {
+        "code": "Blurred Vision",
+        "level": "utama"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "sering"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "kadang"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      }
+    ],
+    "Cerebral Palsy": [
+      {
+        "code": "Muscle Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "utama"
+      },
+      {
+        "code": "Developmental Delay",
+        "level": "utama"
+      },
+      {
+        "code": "Seizure",
+        "level": "sering"
+      },
+      {
+        "code": "Tremor",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "kadang"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      }
+    ],
+    "Chickenpox": [
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Itching",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "kadang"
+      }
+    ],
+    "Cholecystitis": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "utama"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Jaundice",
+        "level": "kadang"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      },
+      {
+        "code": "Back Pain",
+        "level": "kadang"
+      }
+    ],
+    "Cholera": [
+      {
+        "code": "Diarrhea",
+        "level": "utama"
+      },
+      {
+        "code": "Vomiting",
+        "level": "utama"
+      },
+      {
+        "code": "Reduced Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Excessive Thirst",
+        "level": "sering"
+      },
+      {
+        "code": "Dry Skin",
+        "level": "kadang"
+      }
+    ],
+    "Chronic Kidney Disease": [
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Reduced Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Itching",
+        "level": "kadang"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "kadang"
+      }
+    ],
+    "Chronic Obstructive Pulmonary Disease (COPD)": [
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Excessive Phlegm",
+        "level": "utama"
+      },
+      {
+        "code": "Wheezing",
+        "level": "sering"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Cirrhosis": [
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Confusion",
+        "level": "kadang"
+      },
+      {
+        "code": "Easy Bruising",
+        "level": "kadang"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      }
+    ],
+    "Colorectal Cancer": [
+      {
+        "code": "Blood in Stool",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "kadang"
+      },
+      {
+        "code": "Constipation",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      },
+      {
+        "code": "Black Stool",
+        "level": "kadang"
+      }
+    ],
+    "Common Cold": [
+      {
+        "code": "Runny Nose",
+        "level": "utama"
+      },
+      {
+        "code": "Nasal Congestion",
+        "level": "utama"
+      },
+      {
+        "code": "Sneezing",
+        "level": "utama"
+      },
+      {
+        "code": "Sore Throat",
+        "level": "sering"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Conjunctivitis (Pink Eye)": [
+      {
+        "code": "Red Eyes",
+        "level": "utama"
+      },
+      {
+        "code": "Itching",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "kadang"
+      },
+      {
+        "code": "Swelling",
+        "level": "kadang"
+      }
+    ],
+    "Coronary Artery Disease": [
+      {
+        "code": "Chest Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      },
+      {
+        "code": "Cold Sweat",
+        "level": "kadang"
+      }
+    ],
+    "Crohn's Disease": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Blood in Stool",
+        "level": "kadang"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Cystic Fibrosis": [
+      {
+        "code": "Excessive Phlegm",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "sering"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "sering"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      },
+      {
+        "code": "Coughing up Blood",
+        "level": "kadang"
+      }
+    ],
+    "Dementia": [
+      {
+        "code": "Memory Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "utama"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      },
+      {
+        "code": "Hallucinations",
+        "level": "kadang"
+      }
+    ],
+    "Dengue Fever": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Rash",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Easy Bruising",
+        "level": "kadang"
+      }
+    ],
+    "Depression": [
+      {
+        "code": "Low Mood",
+        "level": "utama"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Diabetes": [
+      {
+        "code": "Excessive Thirst",
+        "level": "utama"
+      },
+      {
+        "code": "Frequent Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "sering"
+      },
+      {
+        "code": "Slow Healing Wounds",
+        "level": "sering"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      }
+    ],
+    "Diverticulitis": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Constipation",
+        "level": "sering"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "kadang"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      },
+      {
+        "code": "Blood in Stool",
+        "level": "kadang"
+      }
+    ],
+    "Down Syndrome": [
+      {
+        "code": "Developmental Delay",
+        "level": "utama"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "utama"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Hearing Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Constipation",
+        "level": "kadang"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "kadang"
+      }
+    ],
+    "Eating Disorders (Anorexia, Bulimia, Binge Eating)": [
+      {
+        "code": "Weight Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "sering"
+      },
+      {
+        "code": "Cold Intolerance",
+        "level": "kadang"
+      },
+      {
+        "code": "Hair Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Irregular Menstruation",
+        "level": "kadang"
+      }
+    ],
+    "Ebola Virus": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Sore Throat",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "sering"
+      }
+    ],
+    "Eczema": [
+      {
+        "code": "Itching",
+        "level": "utama"
+      },
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Dry Skin",
+        "level": "sering"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "sering"
+      }
+    ],
+    "Endometriosis": [
+      {
+        "code": "Pelvic Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Painful Periods",
+        "level": "utama"
+      },
+      {
+        "code": "Irregular Menstruation",
+        "level": "sering"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Epilepsy": [
+      {
+        "code": "Seizure",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "sering"
+      },
+      {
+        "code": "Fainting",
+        "level": "sering"
+      },
+      {
+        "code": "Memory Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Tremor",
+        "level": "kadang"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      }
+    ],
+    "Esophageal Cancer": [
+      {
+        "code": "Difficulty Swallowing",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Hoarseness",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting Blood",
+        "level": "kadang"
+      },
+      {
+        "code": "Black Stool",
+        "level": "kadang"
+      },
+      {
+        "code": "Heartburn",
+        "level": "kadang"
+      }
+    ],
+    "Fibromyalgia": [
+      {
+        "code": "Muscle Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      }
+    ],
+    "Gastroenteritis": [
+      {
+        "code": "Diarrhea",
+        "level": "utama"
+      },
+      {
+        "code": "Vomiting",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      }
+    ],
+    "Glaucoma": [
+      {
+        "code": "Blurred Vision",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "kadang"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "sering"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "kadang"
+      }
+    ],
+    "Gout": [
+      {
+        "code": "Joint Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Hemophilia": [
+      {
+        "code": "Easy Bruising",
+        "level": "utama"
+      },
+      {
+        "code": "Easy Bleeding",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Blood in Urine",
+        "level": "kadang"
+      },
+      {
+        "code": "Blood in Stool",
+        "level": "kadang"
+      }
+    ],
+    "Hemorrhoids": [
+      {
+        "code": "Blood in Stool",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Itching",
+        "level": "sering"
+      },
+      {
+        "code": "Constipation",
+        "level": "kadang"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      }
+    ],
+    "Hepatitis": [
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Hepatitis B": [
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "kadang"
+      }
+    ],
+    "HIV/AIDS": [
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Night Sweats",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "utama"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "kadang"
+      }
+    ],
+    "Hyperglycemia": [
+      {
+        "code": "Excessive Thirst",
+        "level": "utama"
+      },
+      {
+        "code": "Frequent Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Slow Healing Wounds",
+        "level": "kadang"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      }
+    ],
+    "Hypertension": [
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Palpitations",
+        "level": "kadang"
+      },
+      {
+        "code": "Nosebleed",
+        "level": "kadang"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      }
+    ],
+    "Hypertensive Heart Disease": [
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      },
+      {
+        "code": "Swelling",
+        "level": "kadang"
+      }
+    ],
+    "Hyperthyroidism": [
+      {
+        "code": "Weight Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Heat Intolerance",
+        "level": "utama"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Excessive Sweating",
+        "level": "sering"
+      },
+      {
+        "code": "Tremor",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Hunger",
+        "level": "kadang"
+      }
+    ],
+    "Hypoglycemia": [
+      {
+        "code": "Confusion",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "sering"
+      },
+      {
+        "code": "Cold Sweat",
+        "level": "sering"
+      },
+      {
+        "code": "Tremor",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      },
+      {
+        "code": "Seizure",
+        "level": "kadang"
+      }
+    ],
+    "Hypothyroidism": [
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Gain",
+        "level": "utama"
+      },
+      {
+        "code": "Cold Intolerance",
+        "level": "utama"
+      },
+      {
+        "code": "Constipation",
+        "level": "sering"
+      },
+      {
+        "code": "Dry Skin",
+        "level": "sering"
+      },
+      {
+        "code": "Hair Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      }
+    ],
+    "Influenza": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Sore Throat",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Chills",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      }
+    ],
+    "Kidney Cancer": [
+      {
+        "code": "Blood in Urine",
+        "level": "utama"
+      },
+      {
+        "code": "Flank Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Swelling",
+        "level": "kadang"
+      }
+    ],
+    "Kidney Disease": [
+      {
+        "code": "Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Reduced Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Itching",
+        "level": "kadang"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "kadang"
+      }
+    ],
+    "Klinefelter Syndrome": [
+      {
+        "code": "Testicular Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "sering"
+      },
+      {
+        "code": "Developmental Delay",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "kadang"
+      }
+    ],
+    "Liver Cancer": [
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      },
+      {
+        "code": "Nausea",
+        "level": "kadang"
+      }
+    ],
+    "Liver Disease": [
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Easy Bruising",
+        "level": "kadang"
+      },
+      {
+        "code": "Swelling",
+        "level": "kadang"
+      }
+    ],
+    "Lung Cancer": [
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Coughing up Blood",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "sering"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Hoarseness",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Lyme Disease": [
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      }
+    ],
+    "Lymphoma": [
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "utama"
+      },
+      {
+        "code": "Night Sweats",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Itching",
+        "level": "kadang"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      }
+    ],
+    "Malaria": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Chills",
+        "level": "utama"
+      },
+      {
+        "code": "Excessive Sweating",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "sering"
+      }
+    ],
+    "Marfan Syndrome": [
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Measles": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Runny Nose",
+        "level": "sering"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "sering"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "kadang"
+      }
+    ],
+    "Melanoma": [
+      {
+        "code": "Skin Sores",
+        "level": "utama"
+      },
+      {
+        "code": "Itching",
+        "level": "sering"
+      },
+      {
+        "code": "Easy Bleeding",
+        "level": "kadang"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Migraine": [
+      {
+        "code": "Headache",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Vomiting",
+        "level": "sering"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "kadang"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      }
+    ],
+    "Multiple Sclerosis": [
+      {
+        "code": "Numbness or Tingling",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Memory Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "One-sided Weakness",
+        "level": "kadang"
+      }
+    ],
+    "Mumps": [
+      {
+        "code": "Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      },
+      {
+        "code": "Testicular Swelling",
+        "level": "kadang"
+      }
+    ],
+    "Muscular Dystrophy": [
+      {
+        "code": "Muscle Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Developmental Delay",
+        "level": "kadang"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "kadang"
+      }
+    ],
+    "Myocardial Infarction (Heart Attack)": [
+      {
+        "code": "Chest Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Cold Sweat",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "kadang"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      }
+    ],
+    "Obsessive-Compulsive Disorder (OCD)": [
+      {
+        "code": "Anxiety",
+        "level": "utama"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "kadang"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      }
+    ],
+    "Osteoarthritis": [
+      {
+        "code": "Joint Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "kadang"
+      },
+      {
+        "code": "Back Pain",
+        "level": "kadang"
+      }
+    ],
+    "Osteomyelitis": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Chills",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "kadang"
+      }
+    ],
+    "Osteoporosis": [
+      {
+        "code": "Back Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Easy Bruising",
+        "level": "kadang"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "kadang"
+      }
+    ],
+    "Otitis Media (Ear Infection)": [
+      {
+        "code": "Ear Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Hearing Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "kadang"
+      },
+      {
+        "code": "Dizziness",
+        "level": "kadang"
+      }
+    ],
+    "Ovarian Cancer": [
+      {
+        "code": "Bloating",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Pelvic Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Urination",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Pancreatic Cancer": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Jaundice",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "utama"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Nausea",
+        "level": "kadang"
+      },
+      {
+        "code": "Diarrhea",
+        "level": "kadang"
+      }
+    ],
+    "Pancreatitis": [
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Nausea",
+        "level": "utama"
+      },
+      {
+        "code": "Vomiting",
+        "level": "utama"
+      },
+      {
+        "code": "Back Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Bloating",
+        "level": "kadang"
+      }
+    ],
+    "Parkinson's Disease": [
+      {
+        "code": "Tremor",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Confusion",
+        "level": "kadang"
+      },
+      {
+        "code": "Memory Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Insomnia",
+        "level": "kadang"
+      }
+    ],
+    "Pneumocystis Pneumonia (PCP)": [
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Night Sweats",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Pneumonia": [
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Chest Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Excessive Phlegm",
+        "level": "sering"
+      },
+      {
+        "code": "Chills",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Pneumothorax": [
+      {
+        "code": "Chest Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "utama"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Palpitations",
+        "level": "kadang"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      }
+    ],
+    "Polio": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "kadang"
+      }
+    ],
+    "Polycystic Ovary Syndrome (PCOS)": [
+      {
+        "code": "Irregular Menstruation",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Gain",
+        "level": "sering"
+      },
+      {
+        "code": "Hair Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Pelvic Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Anxiety",
+        "level": "kadang"
+      },
+      {
+        "code": "Low Mood",
+        "level": "kadang"
+      }
+    ],
+    "Prader-Willi Syndrome": [
+      {
+        "code": "Frequent Hunger",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Gain",
+        "level": "utama"
+      },
+      {
+        "code": "Developmental Delay",
+        "level": "utama"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "kadang"
+      }
+    ],
+    "Prostate Cancer": [
+      {
+        "code": "Frequent Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Painful Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Blood in Urine",
+        "level": "sering"
+      },
+      {
+        "code": "Flank Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Back Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Psoriasis": [
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Itching",
+        "level": "utama"
+      },
+      {
+        "code": "Dry Skin",
+        "level": "sering"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "kadang"
+      }
+    ],
+    "Rabies": [
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Confusion",
+        "level": "utama"
+      },
+      {
+        "code": "Hallucinations",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "utama"
+      },
+      {
+        "code": "Excessive Sweating",
+        "level": "sering"
+      },
+      {
+        "code": "Seizure",
+        "level": "kadang"
+      }
+    ],
+    "Rheumatoid Arthritis": [
+      {
+        "code": "Joint Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      }
+    ],
+    "Rubella": [
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "kadang"
+      },
+      {
+        "code": "Runny Nose",
+        "level": "kadang"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "kadang"
+      }
+    ],
+    "Schizophrenia": [
+      {
+        "code": "Hallucinations",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Low Mood",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "sering"
+      },
+      {
+        "code": "Insomnia",
+        "level": "kadang"
+      },
+      {
+        "code": "Irritability",
+        "level": "kadang"
+      }
+    ],
+    "Scoliosis": [
+      {
+        "code": "Back Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Stiffness",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "kadang"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "kadang"
+      }
+    ],
+    "Sepsis": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Chills",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "utama"
+      },
+      {
+        "code": "Palpitations",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Breathing",
+        "level": "sering"
+      },
+      {
+        "code": "Reduced Urination",
+        "level": "sering"
+      },
+      {
+        "code": "Cold Sweat",
+        "level": "kadang"
+      }
+    ],
+    "Sickle Cell Anemia": [
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Pale Skin",
+        "level": "sering"
+      },
+      {
+        "code": "Jaundice",
+        "level": "kadang"
+      },
+      {
+        "code": "Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "kadang"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "kadang"
+      }
+    ],
+    "Sinusitis": [
+      {
+        "code": "Nasal Congestion",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "utama"
+      },
+      {
+        "code": "Runny Nose",
+        "level": "sering"
+      },
+      {
+        "code": "Cough",
+        "level": "sering"
+      },
+      {
+        "code": "Sore Throat",
+        "level": "kadang"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Sleep Apnea": [
+      {
+        "code": "Insomnia",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Irritability",
+        "level": "kadang"
+      },
+      {
+        "code": "Anxiety",
+        "level": "kadang"
+      }
+    ],
+    "Spina Bifida": [
+      {
+        "code": "Muscle Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Numbness or Tingling",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Reduced Urination",
+        "level": "kadang"
+      },
+      {
+        "code": "Constipation",
+        "level": "kadang"
+      },
+      {
+        "code": "Developmental Delay",
+        "level": "sering"
+      },
+      {
+        "code": "Skin Sores",
+        "level": "kadang"
+      }
+    ],
+    "Stroke": [
+      {
+        "code": "One-sided Weakness",
+        "level": "utama"
+      },
+      {
+        "code": "Confusion",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "sering"
+      },
+      {
+        "code": "Blurred Vision",
+        "level": "sering"
+      },
+      {
+        "code": "Dizziness",
+        "level": "sering"
+      },
+      {
+        "code": "Fainting",
+        "level": "kadang"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      }
+    ],
+    "Systemic Lupus Erythematosus (SLE)": [
+      {
+        "code": "Joint Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Fatigue",
+        "level": "utama"
+      },
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Sensitivity to Light",
+        "level": "sering"
+      },
+      {
+        "code": "Hair Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Swelling",
+        "level": "sering"
+      }
+    ],
+    "Testicular Cancer": [
+      {
+        "code": "Testicular Swelling",
+        "level": "utama"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Back Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Fatigue",
+        "level": "kadang"
+      }
+    ],
+    "Tetanus": [
+      {
+        "code": "Muscle Weakness",
+        "level": "sering"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "sering"
+      },
+      {
+        "code": "Seizure",
+        "level": "kadang"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Excessive Sweating",
+        "level": "kadang"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "kadang"
+      }
+    ],
+    "Thyroid Cancer": [
+      {
+        "code": "Hoarseness",
+        "level": "utama"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "kadang"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "kadang"
+      }
+    ],
+    "Tonsillitis": [
+      {
+        "code": "Sore Throat",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Difficulty Swallowing",
+        "level": "sering"
+      },
+      {
+        "code": "Swollen Lymph Nodes",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "kadang"
+      }
+    ],
+    "Tourette Syndrome": [
+      {
+        "code": "Tremor",
+        "level": "utama"
+      },
+      {
+        "code": "Irritability",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "kadang"
+      },
+      {
+        "code": "Insomnia",
+        "level": "kadang"
+      }
+    ],
+    "Tuberculosis": [
+      {
+        "code": "Cough",
+        "level": "utama"
+      },
+      {
+        "code": "Coughing up Blood",
+        "level": "sering"
+      },
+      {
+        "code": "Night Sweats",
+        "level": "sering"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "kadang"
+      }
+    ],
+    "Turner Syndrome": [
+      {
+        "code": "Growth Problems",
+        "level": "utama"
+      },
+      {
+        "code": "Irregular Menstruation",
+        "level": "utama"
+      },
+      {
+        "code": "Swelling",
+        "level": "sering"
+      },
+      {
+        "code": "Hearing Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "kadang"
+      },
+      {
+        "code": "Easy Bruising",
+        "level": "kadang"
+      }
+    ],
+    "Typhoid Fever": [
+      {
+        "code": "Fever",
+        "level": "utama"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Constipation",
+        "level": "sering"
+      },
+      {
+        "code": "Loss of Appetite",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Rash",
+        "level": "kadang"
+      }
+    ],
+    "Ulcerative Colitis": [
+      {
+        "code": "Diarrhea",
+        "level": "utama"
+      },
+      {
+        "code": "Blood in Stool",
+        "level": "utama"
+      },
+      {
+        "code": "Abdominal Pain",
+        "level": "utama"
+      },
+      {
+        "code": "Weight Loss",
+        "level": "sering"
+      },
+      {
+        "code": "Fatigue",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      }
+    ],
+    "Urinary Tract Infection": [
+      {
+        "code": "Painful Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Frequent Urination",
+        "level": "utama"
+      },
+      {
+        "code": "Flank Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Blood in Urine",
+        "level": "sering"
+      },
+      {
+        "code": "Fever",
+        "level": "kadang"
+      },
+      {
+        "code": "Nausea",
+        "level": "kadang"
+      }
+    ],
+    "Williams Syndrome": [
+      {
+        "code": "Developmental Delay",
+        "level": "utama"
+      },
+      {
+        "code": "Growth Problems",
+        "level": "sering"
+      },
+      {
+        "code": "Poor Concentration",
+        "level": "sering"
+      },
+      {
+        "code": "Anxiety",
+        "level": "kadang"
+      },
+      {
+        "code": "Frequent Infections",
+        "level": "kadang"
+      }
+    ],
+    "Zika Virus": [
+      {
+        "code": "Rash",
+        "level": "utama"
+      },
+      {
+        "code": "Fever",
+        "level": "sering"
+      },
+      {
+        "code": "Joint Pain",
+        "level": "sering"
+      },
+      {
+        "code": "Red Eyes",
+        "level": "sering"
+      },
+      {
+        "code": "Headache",
+        "level": "sering"
+      },
+      {
+        "code": "Muscle Pain",
+        "level": "kadang"
+      }
+    ]
+  },
+  "patched_at": "2026-10-06T04:44:27.006Z",
+  "reviewed_at": "2026-10-06T05:02:40.208Z"
+}

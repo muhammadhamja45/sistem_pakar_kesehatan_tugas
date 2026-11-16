@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PakarSehat — Sistem Pakar Diagnosis Penyakit</title>
+<meta name="description" content="Sistem pakar diagnosis penyakit berbasis gejala dengan forward chaining, dilengkapi analisis Gemini AI dan DeepSeek AI. Edukatif, bukan pengganti dokter.">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="manifest" href="pwa/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="pwa/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>
+(function () {
+  try {
+    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="landing">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+
+<header class="landing-nav">
+  <div class="landing-nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-name">PakarSehat</span>
+        <span class="brand-sub">Sistem Pakar Diagnosis</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi">
+      <a href="#fitur">Fitur</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <a href="cara-kerja.html">Dokumentasi</a>
+      <a class="btn btn-secondary btn-sm" id="nav-login" href="login.html">Masuk</a>
+      <a class="btn btn-primary btn-sm" id="nav-cta" href="register.html">Daftar gratis</a>
+    </nav>
+  </div>
+</header>
+
+<main id="konten">
+  <section class="hero">
+    <div>
+      <span class="hero-badge">Rule-based expert system + Gemini AI + DeepSeek AI</span>
+      <h1>Kenali kemungkinan kondisi kesehatan dari gejala yang Anda rasakan</h1>
+      <p class="hero-lead">
+        PakarSehat mencocokkan gejala Anda dengan basis pengetahuan yang dibangun dari dataset
+        <em>Disease Symptoms and Patient Profile</em> menggunakan forward chaining, lalu
+        menjelaskan hasilnya lewat analisis Gemini AI dan DeepSeek AI secara terpisah.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="diagnosis.html">
+          Mulai diagnosis
+        </a>
+        <a class="btn btn-secondary btn-lg" href="#cara-kerja">Lihat cara kerja</a>
+      </div>
+      <p class="hero-note">
+        Edukatif dan bukan pengganti pemeriksaan dokter · Dapat dipasang sebagai aplikasi (PWA)
+      </p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="report-card">
+        <div class="report-head">
+          <span class="report-kicker">Contoh keluaran sistem pakar</span>
+          <span class="report-index">DX / 014</span>
+        </div>
+        <div class="report-title-row">
+          <div>
+            <div class="report-label">Kandidat utama</div>
+            <h3 class="report-title">Pneumonia</h3>
+          </div>
+          <div class="report-score">82<span>%</span></div>
+        </div>
+        <div class="report-bar"><span style="width:82%"></span></div>
+        <div class="report-scale"><span>0</span><span>50</span><span>100</span></div>
+        <div class="report-list">
+          <div class="report-line yes"><span>Demam</span><span class="w">0.80</span></div>
+          <div class="report-line yes"><span>Batuk</span><span class="w">0.80</span></div>
+          <div class="report-line no"><span>Sesak napas</span><span class="w">0.90</span></div>
+        </div>
+        <div class="report-foot">
+          <span class="report-tag">Forward chaining</span>
+          <span class="report-tag">3 dari 5 rule</span>
+          <span class="report-tag">Edukatif</span>
+        </div>
+      </div>
+      <div class="hero-engines">
+        <div class="engine-chip">
+          <span class="dot solid"></span>
+          <div><b>Sistem pakar</b><span>Hasil utama</span></div>
+        </div>
+        <div class="engine-chip">
+          <span class="dot"></span>
+          <div><b>Gemini AI</b><span>Interpretasi</span></div>
+        </div>
+        <div class="engine-chip">
+          <span class="dot"></span>
+          <div><b>DeepSeek AI</b><span>Pembanding</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fitur">
+    <div class="section-head">
+      <div class="section-kicker"><span>01</span> Kapabilitas</div>
+      <h2>Satu alur, tiga mesin analisis</h2>
+      <p>Hasil tiap mesin ditampilkan terpisah dengan identitas sumbernya masing-masing — tidak pernah dicampur menjadi satu klaim.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="activity" data-icon-size="16"></span>
+        <h3>Sistem pakar forward chaining</h3>
+        <p>Gejala yang Anda pilih menjadi fakta, dicocokkan dengan rule setiap penyakit, lalu dihitung kecocokan berbobotnya. Rule yang terpenuhi dapat dilihat secara transparan.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="sparkles" data-icon-size="16"></span>
+        <h3>Gemini AI</h3>
+        <p>Memberikan interpretasi hasil sistem pakar, penjelasan umum gejala, informasi tambahan yang relevan, dan saran langkah berikutnya — selalu dalam bingkai edukatif.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="zap" data-icon-size="16"></span>
+        <h3>DeepSeek AI</h3>
+        <p>Menyediakan analisis alternatif dengan konteks yang sama, sehingga Anda dapat membandingkan dua sudut pandang penjelasan secara berdampingan.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="clock" data-icon-size="16"></span>
+        <h3>Riwayat tersimpan</h3>
+        <p>Setiap diagnosis beserta analisis AI tersimpan di akun Supabase Anda, lengkap dengan relasi gejala dan catatan pribadi.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="smartphone" data-icon-size="16"></span>
+        <h3>Multi-device & realtime</h3>
+        <p>Buka akun yang sama dari laptop, tablet, maupun ponsel. Percakapan AI dan riwayat diagnosis tersinkronisasi lewat Supabase Realtime.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-ico" data-icon="shield" data-icon-size="16"></span>
+        <h3>Data terisolasi & aman</h3>
+        <p>Row Level Security memastikan hanya Anda yang dapat membaca riwayat dan percakapan milik Anda. API key AI tidak pernah menyentuh browser.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="cara-kerja">
+    <div class="section-head">
+      <div class="section-kicker"><span>02</span> Alur kerja</div>
+      <h2>Cara kerja</h2>
+      <p>Empat langkah dari gejala menuju penjelasan yang dapat ditindaklanjuti.</p>
+    </div>
+    <div class="step-grid">
+      <article class="step-card">
+        <h4>Isi profil & pilih gejala</h4>
+        <p>Isi usia dan jenis kelamin (opsional), lalu pilih gejala yang Anda alami melalui pencarian atau filter kategori.</p>
+      </article>
+      <article class="step-card">
+        <h4>Sistem pakar menganalisis</h4>
+        <p>Forward chaining mencocokkan fakta dengan rule, menghitung kecocokan berbobot, dan menyusun peringkat kemungkinan.</p>
+      </article>
+      <article class="step-card">
+        <h4>Gemini & DeepSeek menjelaskan</h4>
+        <p>Kedua AI menerima konteks yang sama — gejala, profil, hasil pakar — dan menuliskan interpretasi masing-masing.</p>
+      </article>
+      <article class="step-card">
+        <h4>Bandingkan & simpan</h4>
+        <p>Lihat persamaan dan perbedaan kedua AI, lanjutkan bertanya lewat chat, dan simpan semuanya ke riwayat akun Anda.</p>
+      </article>
+    </div>
+    <div class="flex flex-wrap mt-3">
+      <a class="btn btn-secondary" href="cara-kerja.html">Lihat diagram alur &amp; dokumentasi teknis</a>
+    </div>
+  </section>
+
+  <section class="cta-band" id="keamanan">
+    <div>
+      <h2>Mulai dari gejala yang Anda rasakan</h2>
+      <p>Gratis, tersimpan otomatis di akun Supabase Anda, dan dapat dipasang sebagai aplikasi.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-white" href="diagnosis.html">Mulai diagnosis</a>
+      <a class="btn btn-outline-white" href="register.html">Daftar akun</a>
+    </div>
+  </section>
+
+  <div class="section section-plain">
+    <div class="disclaimer-box">
+      <strong>Catatan penting:</strong> Hasil aplikasi ini merupakan informasi edukatif berdasarkan data dan rule yang
+      digunakan. Hasil ini bukan diagnosis medis final dan tidak menggantikan pemeriksaan oleh tenaga kesehatan
+      profesional. Jika gejala terasa berat, memburuk dengan cepat, atau termasuk tanda kegawatdaruratan, segera cari
+      bantuan medis profesional.
+    </div>
+  </div>
+</main>
+
+<footer class="landing-footer">
+  <div>© <span id="year"></span> PakarSehat · Sistem Pakar Diagnosis Penyakit (edukatif)</div>
+  <div>HTML5 · CSS3 · JavaScript murni · Supabase · Gemini · DeepSeek</div>
+</footer>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+<script>
+(function () {
+  var mark = document.querySelector(".brand-mark");
+  if (mark && window.UI) mark.innerHTML = UI.icon("pulse", 20);
+  if (window.UI) UI.hydrateIcons(document);
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  if (window.Auth) {
+    Auth.getSession().then(function (session) {
+      if (!session) return;
+      var login = document.getElementById("nav-login");
+      var cta = document.getElementById("nav-cta");
+      if (login) login.classList.add("hidden");
+      if (cta) {
+        cta.textContent = "Buka Dashboard";
+        cta.setAttribute("href", "dashboard.html");
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,572 @@
+{
+  "Breast Cancer": {
+    "description": "Kanker payudara terjadi ketika sel di jaringan payudara tumbuh tidak terkendali dan membentuk tumor. Faktor risiko meliputi usia, riwayat keluarga, mutasi gen tertentu, serta paparan hormon dalam jangka panjang. Deteksi dini melalui pemeriksaan payudara dan skrining dapat membantu penanganan lebih awal.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Lakukan pemeriksaan payudara sendiri dan ikuti skrining sesuai anjuran usia, serta jaga berat badan ideal dan batasi konsumsi alkohol."
+  },
+  "Bronchitis": {
+    "description": "Bronkitis adalah peradangan pada saluran bronkus yang sering disebabkan oleh infeksi virus. Gejalanya dapat berupa batuk berdahak, nyeri dada, dan sesak ringan, serta dapat bersifat akut atau kronis. Kondisi ini umumnya tidak menular langsung, tetapi infeksi penyebabnya bisa menular.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Hindari asap rokok dan polusi udara, cuci tangan secara rutin, serta istirahat cukup agar daya tahan tubuh tetap terjaga."
+  },
+  "Cataracts": {
+    "description": "Katarak adalah pengeruhan lensa mata yang membuat penglihatan menjadi kabur, silau, atau warna tampak pudar. Kondisi ini sering terkait dengan penuaan, diabetes, merokok, atau cedera mata. Pemeriksaan mata rutin dapat membantu mendeteksi perubahan lensa lebih awal.",
+    "category": "Mata & THT",
+    "prevention": "Lindungi mata dari paparan sinar ultraviolet, kontrol kadar gula darah, hentikan kebiasaan merokok, dan lakukan pemeriksaan mata secara berkala."
+  },
+  "Cerebral Palsy": {
+    "description": "Cerebral palsy adalah gangguan gerak dan postur akibat kelainan perkembangan atau cedera otak yang terjadi sebelum, selama, atau sesaat setelah kelahiran. Gejalanya bervariasi, mulai dari kekakuan otot hingga gangguan koordinasi, dan tidak selalu disertai gangguan intelektual. Kondisi ini bukan penyakit menular.",
+    "category": "Neurologis",
+    "prevention": "Lakukan perawatan kehamilan secara rutin, cegah infeksi dan cedera saat hamil, serta pastikan proses persalinan ditangani tenaga kesehatan yang kompeten."
+  },
+  "Chickenpox": {
+    "description": "Cacar air adalah infeksi virus varicella-zoster yang sangat menular dan ditandai dengan ruam gatal berisi cairan, demam, serta lemas. Penyakit ini umumnya ringan pada anak, tetapi bisa lebih berat pada bayi, orang dewasa, dan individu dengan daya tahan tubuh lemah. Penularan terjadi melalui droplet dan kontak langsung dengan lesi.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Berikan vaksin varicella sesuai anjuran, hindari kontak dengan penderita, dan isolasi penderita hingga seluruh lesi mengering."
+  },
+  "Cholecystitis": {
+    "description": "Kolesistitis adalah peradangan pada kandung empedu yang sering dipicu oleh batu empedu yang menyumbat saluran empedu. Gejalanya dapat berupa nyeri perut kanan atas, demam, mual, dan nyeri saat perut ditekan. Kondisi ini memerlukan evaluasi medis karena dapat menimbulkan komplikasi.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Jaga berat badan ideal, konsumsi makanan berserat, hindari penurunan berat badan yang terlalu cepat, dan segera periksa bila nyeri perut kanan atas berulang."
+  },
+  "Cholera": {
+    "description": "Kolera adalah infeksi bakteri Vibrio cholerae pada usus yang dapat menyebabkan diare cair hebat dan dehidrasi cepat. Penularan umumnya melalui air atau makanan yang terkontaminasi. Tanpa penanganan cepat, kolera dapat berakibat serius, terutama pada anak dan orang dengan gizi buruk.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Gunakan air minum yang bersih dan aman, jaga sanitasi serta kebersihan tangan, dan segera berikan oralit bila terjadi diare hebat."
+  },
+  "Chronic Kidney Disease": {
+    "description": "Penyakit ginjal kronis adalah penurunan fungsi ginjal secara bertahap yang berlangsung lebih dari tiga bulan. Penyebab umumnya meliputi diabetes, hipertensi, dan peradangan ginjal berkepanjangan. Pada tahap awal sering tanpa gejala, sehingga pemeriksaan fungsi ginjal penting bagi kelompok berisiko.",
+    "category": "Ginjal & Saluran Kemih",
+    "prevention": "Kontrol tekanan darah dan kadar gula darah, cukupi kebutuhan cairan, hindari obat pereda nyeri jangka panjang tanpa pengawasan, dan lakukan cek fungsi ginjal secara berkala."
+  },
+  "Chronic Obstructive Pulmonary Disease (COPD)": {
+    "description": "PPOK adalah penyakit paru kronis yang ditandai hambatan aliran udara menetap dan sulit bernapas. Penyebab utama adalah paparan asap rokok dalam jangka panjang, meskipun polusi dan debu kerja juga berperan. Gejalanya dapat memburuk secara bertahap dan memengaruhi kualitas hidup.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Berhenti merokok dan hindari paparan asap serta polusi, ikuti vaksinasi influenza dan pneumokokus, serta lakukan latihan pernapasan sesuai anjuran."
+  },
+  "Cirrhosis": {
+    "description": "Sirosis adalah kerusakan hati lanjut yang ditandai jaringan parut dan gangguan fungsi hati. Penyebab umumnya meliputi konsumsi alkohol berlebihan, hepatitis B atau C kronis, dan perlemakan hati. Kondisi ini dapat menimbulkan komplikasi seperti penumpukan cairan dan gangguan pembekuan darah.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Hindari konsumsi alkohol berlebihan, lakukan vaksinasi hepatitis B, jaga berat badan ideal, dan ikuti skrining hepatitis bila berisiko."
+  },
+  "Colorectal Cancer": {
+    "description": "Kanker kolorektal adalah kanker yang tumbuh di usus besar atau rektum, sering kali berkembang dari polip. Faktor risiko meliputi usia, riwayat keluarga, pola makan rendah serat, dan gaya hidup kurang aktif. Skrining dapat mendeteksi polip atau kanker pada tahap awal.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Konsumsi makanan tinggi serat, batasi daging merah dan daging olahan, rutin berolahraga, serta ikuti skrining kolorektal sesuai anjuran usia."
+  },
+  "Common Cold": {
+    "description": "Flu biasa adalah infeksi virus ringan pada saluran pernapasan atas yang menyebabkan pilek, bersin, batuk, dan tenggorokan tidak nyaman. Gejalanya umumnya membaik dalam beberapa hari hingga satu minggu tanpa penanganan khusus. Penularan terjadi melalui droplet dan kontak dengan permukaan yang terkontaminasi.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Cuci tangan secara rutin, hindari menyentuh wajah dengan tangan kotor, jaga daya tahan tubuh, dan terapkan etika batuk atau bersin."
+  },
+  "Conjunctivitis (Pink Eye)": {
+    "description": "Konjungtivitis adalah peradangan pada selaput lendir yang melapisi bagian putih mata dan kelopak mata bagian dalam. Penyebabnya bisa infeksi virus, bakteri, atau reaksi alergi, dan gejalanya meliputi mata merah, gatal, serta keluar kotoran mata. Kondisi ini umumnya tidak berbahaya, tetapi dapat menular terutama jika disebabkan infeksi.",
+    "category": "Mata & THT",
+    "prevention": "Cuci tangan dengan sabun secara rutin, hindari berbagi handuk atau alat rias mata, dan jangan menyentuh mata dengan tangan kotor."
+  },
+  "Coronary Artery Disease": {
+    "description": "Penyakit arteri koroner terjadi ketika pembuluh darah yang memasok oksigen ke jantung menyempit akibat penumpukan plak kolesterol. Hal ini dapat mengurangi aliran darah ke otot jantung dan berisiko menimbulkan nyeri dada atau serangan jantung. Faktor risiko meliputi tekanan darah tinggi, kolesterol tinggi, merokok, dan diabetes.",
+    "category": "Kardiovaskular",
+    "prevention": "Terapkan pola makan sehat rendah lemak jenuh, rutin berolahraga, berhenti merokok, serta kontrol tekanan darah dan kadar kolesterol secara berkala."
+  },
+  "Crohn's Disease": {
+    "description": "Crohn's disease adalah penyakit radang usus kronis yang dapat menyerang saluran pencernaan dari mulut hingga anus. Gejalanya sering berupa nyeri perut, diare berkepanjangan, kelelahan, dan penurunan berat badan. Penyebab pastinya belum diketahui, namun diduga melibatkan faktor genetik, imun, dan lingkungan.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Tidak ada cara pasti untuk mencegahnya, tetapi berhenti merokok, mengelola stres, dan menjalani pola makan seimbang dapat membantu mengurangi risiko kekambuhan."
+  },
+  "Cystic Fibrosis": {
+    "description": "Cystic fibrosis adalah kelainan genetik yang menyebabkan produksi lendir menjadi sangat kental dan lengket, terutama di paru-paru dan sistem pencernaan. Kondisi ini dapat memicu infeksi paru berulang, gangguan penyerapan nutrisi, serta masalah pertumbuhan. Penyakit ini diturunkan secara autosomal resesif dari orang tua pembawa gen.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Lakukan konsultasi dan skrining genetik sebelum merencanakan kehamilan, terutama bila ada riwayat keluarga, untuk menilai risiko menurunkan penyakit ini."
+  },
+  "Dementia": {
+    "description": "Demensia adalah istilah umum untuk penurunan fungsi kognitif yang progresif, seperti daya ingat, berpikir, dan kemampuan berkomunikasi. Kondisi ini dapat mengganggu aktivitas sehari-hari dan biasanya lebih sering terjadi pada usia lanjut. Penyebab tersering adalah penyakit Alzheimer, meski ada banyak penyebab lain.",
+    "category": "Neurologis",
+    "prevention": "Jaga kesehatan jantung dan pembuluh darah, aktif secara fisik dan mental, serta kelola faktor risiko seperti tekanan darah tinggi dan diabetes untuk mendukung kesehatan otak."
+  },
+  "Dengue Fever": {
+    "description": "Demam berdarah dengue adalah infeksi virus dengue yang ditularkan melalui gigitan nyamuk Aedes aegypti dan Aedes albopictus. Gejalanya meliputi demam tinggi mendadak, nyeri kepala, nyeri otot dan sendi, serta ruam kulit. Pada kasus berat dapat terjadi perdarahan dan syok yang memerlukan penanganan medis segera.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Lakukan 3M Plus (menguras, menutup, dan mendaur ulang barang bekas) untuk memberantas sarang nyamuk, serta gunakan losion antinyamuk dan kelambu saat tidur."
+  },
+  "Depression": {
+    "description": "Depresi adalah gangguan suasana hati yang menyebabkan perasaan sedih, kehilangan minat, dan gangguan fungsi sehari-hari secara berkepanjangan. Gejalanya dapat mencakup perubahan tidur, nafsu makan, energi, dan konsentrasi. Depresi bukan sekadar rasa sedih biasa dan dapat membaik dengan bantuan profesional.",
+    "category": "Kesehatan Mental",
+    "prevention": "Kelola stres dengan baik, jaga dukungan sosial, tidur cukup, dan segera cari bantuan profesional jika muncul gejala yang mengganggu aktivitas harian."
+  },
+  "Diabetes": {
+    "description": "Diabetes adalah penyakit metabolik kronis yang ditandai dengan kadar gula darah tinggi akibat gangguan produksi atau kerja insulin. Jika tidak dikelola, kondisi ini dapat merusak pembuluh darah dan meningkatkan risiko komplikasi pada mata, ginjal, saraf, dan jantung. Ada beberapa tipe, dengan diabetes tipe 2 sebagai yang paling umum.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Terapkan pola makan sehat bergizi seimbang, rutin berolahraga, jaga berat badan ideal, dan lakukan pemeriksaan gula darah secara berkala."
+  },
+  "Diverticulitis": {
+    "description": "Divertikulitis adalah peradangan atau infeksi pada divertikula, yaitu kantong kecil yang terbentuk di dinding usus besar. Gejalanya sering berupa nyeri perut, terutama di sisi kiri bawah, demam, dan perubahan pola buang air besar. Kondisi ini lebih sering terjadi pada usia lanjut dan dapat dipicu oleh sembelit kronis.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Konsumsi makanan tinggi serat seperti buah, sayur, dan biji-bijian, minum cukup air, serta hindari sembelit untuk mengurangi risiko peradangan divertikula."
+  },
+  "Down Syndrome": {
+    "description": "Sindrom Down adalah kelainan genetik yang disebabkan oleh adanya salinan ekstra kromosom 21. Kondisi ini dapat memengaruhi perkembangan fisik dan intelektual serta berhubungan dengan masalah kesehatan tertentu seperti kelainan jantung bawaan. Setiap individu dengan sindrom Down memiliki kemampuan dan kebutuhan yang berbeda-beda.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Sindrom Down tidak dapat dicegah, namun skrining dan konsultasi genetik selama kehamilan dapat membantu mempersiapkan penanganan dan dukungan yang tepat."
+  },
+  "Eating Disorders (Anorexia, Bulimia, Binge Eating)": {
+    "description": "Gangguan makan adalah kondisi serius yang ditandai oleh pola makan dan perilaku terkait berat badan yang tidak sehat. Anorexia, bulimia, dan binge eating disorder dapat memengaruhi kesehatan fisik, emosi, dan fungsi sosial seseorang. Gangguan ini memerlukan pendekatan medis dan psikologis yang komprehensif.",
+    "category": "Kesehatan Mental",
+    "prevention": "Promosikan citra tubuh yang positif, hindari diet ekstrem, dan segera cari bantuan profesional jika muncul pikiran atau perilaku makan yang mengganggu."
+  },
+  "Ebola Virus": {
+    "description": "Penyakit virus Ebola adalah penyakit infeksi berat yang disebabkan oleh virus Ebola dan dapat menyebabkan demam, perdarahan, serta kegagalan organ. Virus ini menular melalui kontak langsung dengan darah atau cairan tubuh penderita atau hewan yang terinfeksi. Wabah biasanya terjadi di wilayah tertentu dan memerlukan tindakan pengendalian infeksi yang ketat.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Hindari kontak dengan cairan tubuh penderita atau hewan yang terinfeksi, gunakan alat pelindung diri saat merawat pasien, dan ikuti anjuran vaksinasi serta kewaspadaan wabah dari otoritas kesehatan."
+  },
+  "Eczema": {
+    "description": "Eczema atau dermatitis atopik adalah kondisi peradangan kulit kronis yang membuat kulit menjadi kering, gatal, dan kemerahan. Kondisi ini dapat dipicu oleh faktor genetik, lingkungan, dan gangguan sistem imun. Gejala dapat bervariasi dan diagnosis perlu ditegakkan oleh tenaga medis.",
+    "category": "Kulit",
+    "prevention": "Jaga kelembapan kulit dengan pelembap rutin, hindari pemicu seperti sabun keras dan stres, serta konsultasikan ke dokter untuk penanganan yang tepat."
+  },
+  "Endometriosis": {
+    "description": "Endometriosis adalah kondisi ketika jaringan mirip lapisan rahim tumbuh di luar rahim, misalnya pada ovarium atau saluran telur. Hal ini dapat menyebabkan nyeri panggul, nyeri haid, dan masalah kesuburan. Diagnosis dan penanganan memerlukan pemeriksaan medis lebih lanjut.",
+    "category": "Lainnya",
+    "prevention": "Belum ada cara pasti untuk mencegah endometriosis, namun menjaga gaya hidup sehat, mengelola nyeri dengan obat pereda, dan berkonsultasi dengan dokter kandungan dapat membantu mengendalikan gejala."
+  },
+  "Epilepsy": {
+    "description": "Epilepsy atau epilepsi adalah gangguan neurologis yang ditandai dengan kejang berulang akibat aktivitas listrik abnormal di otak. Penyebabnya beragam, termasuk kelainan genetik, cedera kepala, atau infeksi. Penanganan biasanya melibatkan obat antiepilepsi dan pemantauan dokter.",
+    "category": "Neurologis",
+    "prevention": "Hindari cedera kepala, kelola demam tinggi pada anak dengan tepat, dan patuhi pengobatan untuk mengurangi risiko kejang berulang."
+  },
+  "Esophageal Cancer": {
+    "description": "Kanker esofagus adalah kanker yang tumbuh di lapisan esofagus (kerongkongan). Faktor risiko meliputi merokok, konsumsi alkohol berlebihan, dan refluks asam kronis. Deteksi dini dan pengobatan spesifik perlu dilakukan oleh ahli onkologi.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Hindari merokok dan alkohol berlebihan, jaga berat badan ideal, serta obati refluks asam lambung secara adekuat untuk menurunkan risiko."
+  },
+  "Fibromyalgia": {
+    "description": "Fibromyalgia adalah sindrom nyeri kronis yang ditandai dengan nyeri otot dan jaringan lunak, kelelahan, serta gangguan tidur. Penyebabnya belum sepenuhnya dipahami, namun diduga melibatkan faktor genetik, stres, dan gangguan sinyal nyeri. Diagnosis ditegakkan berdasarkan gejala dan pemeriksaan klinis.",
+    "category": "Muskuloskeletal",
+    "prevention": "Rutin berolahraga ringan, kelola stres dengan baik, dan jaga pola tidur yang sehat untuk membantu mengurangi gejala."
+  },
+  "Gastroenteritis": {
+    "description": "Gastroenteritis adalah peradangan pada lambung dan usus yang sering disebabkan oleh infeksi virus, bakteri, atau parasit. Gejala umum meliputi diare, mual, muntah, dan nyeri perut. Sebagian besar kasus dapat sembuh sendiri, tetapi dehidrasi perlu diwaspadai.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Cuci tangan dengan sabun sebelum makan dan setelah dari toilet, konsumsi makanan dan air yang bersih, serta lakukan vaksinasi rotavirus pada anak."
+  },
+  "Glaucoma": {
+    "description": "Glaukoma adalah kelompok penyakit mata yang merusak saraf optik, seringkali terkait dengan peningkatan tekanan intraokular. Kondisi ini dapat menyebabkan kehilangan penglihatan progresif dan tidak dapat kembali. Deteksi dini melalui pemeriksaan mata sangat penting.",
+    "category": "Mata & THT",
+    "prevention": "Lakukan pemeriksaan mata secara rutin, terutama jika berisiko, dan gunakan obat tetes mata sesuai anjuran dokter untuk mengontrol tekanan bola mata."
+  },
+  "Gout": {
+    "description": "Gout adalah bentuk artritis inflamasi yang disebabkan oleh penumpukan kristal asam urat di sendi. Serangan biasanya ditandai dengan nyeri hebat, kemerahan, dan pembengkakan pada sendi, sering di jempol kaki. Pengelolaan meliputi diet dan obat penurun asam urat.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Batasi konsumsi makanan tinggi purin seperti daging merah dan jeroan, hindari alkohol, serta jaga berat badan ideal dan cukup minum air."
+  },
+  "Hemophilia": {
+    "description": "Hemofilia adalah kelainan perdarahan genetik yang disebabkan kekurangan faktor pembekuan darah tertentu. Penderita dapat mengalami perdarahan berkepanjangan bahkan setelah cedera ringan. Penanganan melibatkan terapi penggantian faktor dan pencegahan cedera.",
+    "category": "Darah",
+    "prevention": "Konsultasi genetik bagi calon orang tua dengan riwayat hemofilia, hindari aktivitas berisiko cedera, dan dapatkan terapi faktor pembekuan secara teratur."
+  },
+  "Hemorrhoids": {
+    "description": "Wasir atau hemoroid adalah pembengkakan pembuluh darah di area rektum dan anus yang dapat menyebabkan nyeri, gatal, dan perdarahan saat buang air besar. Faktor risiko termasuk sembelit kronis, duduk lama, dan kehamilan. Penanganan awal dapat berupa perubahan gaya hidup.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Konsumsi makanan tinggi serat, minum banyak air, hindari mengejan saat buang air besar, dan jangan duduk terlalu lama."
+  },
+  "Hepatitis": {
+    "description": "Hepatitis adalah peradangan pada hati yang dapat disebabkan oleh infeksi virus, alkohol, atau obat-obatan. Gejala meliputi kuning pada kulit dan mata, mual, dan nyeri perut. Jenis hepatitis virus yang umum adalah hepatitis A, B, dan C.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Jaga kebersihan diri dan makanan, hindari konsumsi alkohol berlebihan, serta lakukan vaksinasi hepatitis A dan B."
+  },
+  "Hepatitis B": {
+    "description": "Hepatitis B adalah infeksi hati yang disebabkan oleh virus hepatitis B (HBV) dan dapat bersifat akut atau kronis. Penularan terjadi melalui darah, cairan tubuh, dan dari ibu ke bayi. Infeksi kronis dapat menyebabkan sirosis atau kanker hati.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Lakukan vaksinasi hepatitis B, gunakan jarum suntik steril, dan hindari hubungan seksual berisiko tanpa pengaman."
+  },
+  "HIV/AIDS": {
+    "description": "HIV (Human Immunodeficiency Virus) adalah virus yang menyerang sistem kekebalan tubuh, khususnya sel CD4. Jika tidak ditangani, infeksi HIV dapat berkembang menjadi AIDS (Acquired Immunodeficiency Syndrome), yaitu kondisi ketika sistem kekebalan tubuh sangat lemah. Penularan utama melalui hubungan seksual tanpa pelindung, transfusi darah, jarum suntik yang terkontaminasi, dan dari ibu ke anak saat persalinan atau menyusui.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Gunakan kondom saat berhubungan seksual, hindari berbagi jarum suntik, dan lakukan tes HIV secara rutin bagi yang berisiko. Pengobatan antiretroviral (ARV) dapat menekan virus dan mencegah penularan."
+  },
+  "Hyperglycemia": {
+    "description": "Hiperglikemia adalah kondisi kadar gula darah yang terlalu tinggi, sering terjadi pada penderita diabetes melitus. Gejalanya bisa termasuk sering haus, sering buang air kecil, kelelahan, dan penglihatan kabur. Jika tidak dikelola, hiperglikemia dapat menyebabkan komplikasi serius seperti kerusakan saraf, ginjal, dan mata.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Kelola pola makan sehat, rutin berolahraga, dan pantau kadar gula darah secara teratur, terutama bagi penderita diabetes. Ikuti anjuran dokter dalam penggunaan obat atau insulin."
+  },
+  "Hypertension": {
+    "description": "Hipertensi atau tekanan darah tinggi adalah kondisi ketika tekanan darah dalam arteri secara konsisten melebihi batas normal, umumnya 140/90 mmHg atau lebih. Kondisi ini sering tanpa gejala namun dapat meningkatkan risiko penyakit jantung, stroke, dan gangguan ginjal. Penyebabnya bisa primer (tanpa penyebab pasti) atau sekunder akibat kondisi lain.",
+    "category": "Kardiovaskular",
+    "prevention": "Kurangi konsumsi garam, pertahankan berat badan ideal, rutin berolahraga, dan kelola stres. Periksa tekanan darah secara berkala dan ikuti saran medis jika diperlukan."
+  },
+  "Hypertensive Heart Disease": {
+    "description": "Penyakit jantung hipertensi adalah kumpulan gangguan jantung yang disebabkan oleh tekanan darah tinggi yang berkepanjangan, seperti penebalan otot jantung (hipertrofi ventrikel kiri), gagal jantung, dan aritmia. Kondisi ini terjadi karena jantung bekerja lebih keras untuk memompa darah melawan tekanan tinggi. Pengendalian tekanan darah sangat penting untuk mencegah perburukan.",
+    "category": "Kardiovaskular",
+    "prevention": "Jaga tekanan darah tetap terkontrol melalui pola makan rendah garam, olahraga teratur, dan minum obat antihipertensi sesuai resep dokter. Hindari rokok dan alkohol berlebihan."
+  },
+  "Hyperthyroidism": {
+    "description": "Hipertiroidisme adalah kondisi ketika kelenjar tiroid memproduksi hormon tiroid secara berlebihan. Gejalanya meliputi penurunan berat badan, jantung berdebar, gemetar, keringat berlebih, dan mudah cemas. Penyebab umum termasuk penyakit Graves, nodul tiroid, dan tiroiditis.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Tidak ada cara pasti untuk mencegah hipertiroidisme, tetapi deteksi dini dan pengobatan tepat dapat mengendalikan gejala. Hindari konsumsi yodium berlebihan jika memiliki risiko, dan rutin periksa ke dokter."
+  },
+  "Hypoglycemia": {
+    "description": "Hipoglikemia adalah kondisi kadar gula darah yang terlalu rendah, biasanya di bawah 70 mg/dL. Gejalanya termasuk lemas, gemetar, keringat dingin, pusing, dan kebingungan. Kondisi ini sering terjadi pada penderita diabetes yang menggunakan insulin atau obat penurun gula darah.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Makan teratur dengan porsi seimbang, jangan melewatkan waktu makan, dan pantau kadar gula darah secara rutin. Kenali tanda-tanda hipoglikemia dan segera konsumsi karbohidrat cepat serap."
+  },
+  "Hypothyroidism": {
+    "description": "Hipotiroidisme adalah kondisi ketika kelenjar tiroid tidak memproduksi cukup hormon tiroid. Gejalanya meliputi kelelahan, berat badan bertambah, kulit kering, sembelit, dan mudah kedinginan. Penyebab umum termasuk penyakit Hashimoto, kekurangan yodium, dan pengobatan tiroid.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Konsumsi yodium secukupnya, terutama dari garam beryodium, dan hindari paparan radiasi berlebihan. Deteksi dini melalui tes darah dapat membantu penanganan tepat."
+  },
+  "Influenza": {
+    "description": "Influenza adalah infeksi virus yang menyerang saluran pernapasan, ditandai dengan demam, batuk, pilek, nyeri otot, dan lemas. Virus influenza menyebar melalui droplet udara saat batuk atau bersin. Penyakit ini umumnya sembuh sendiri, tetapi bisa berbahaya bagi kelompok rentan seperti lansia dan anak-anak.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Lakukan vaksinasi influenza tahunan, cuci tangan dengan sabun, dan hindari kontak dekat dengan orang sakit. Tutup mulut saat batuk atau bersin."
+  },
+  "Kidney Cancer": {
+    "description": "Kanker ginjal adalah pertumbuhan sel ganas yang dimulai di ginjal, paling sering jenis karsinoma sel ginjal. Gejalanya bisa berupa darah dalam urine, nyeri punggung, penurunan berat badan, dan massa di perut, meskipun sering tanpa gejala awal. Faktor risiko termasuk merokok, obesitas, dan hipertensi.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Berhenti merokok, jaga berat badan ideal, dan kelola tekanan darah. Konsultasi dokter jika ada gejala mencurigakan."
+  },
+  "Kidney Disease": {
+    "description": "Penyakit ginjal adalah kondisi ketika fungsi ginjal menurun, baik akut maupun kronis. Ginjal berperan menyaring limbah dan cairan dari darah; gangguannya dapat menyebabkan penumpukan zat sisa, pembengkakan, dan komplikasi lain. Penyebab umum termasuk diabetes, hipertensi, dan infeksi.",
+    "category": "Ginjal & Saluran Kemih",
+    "prevention": "Minum air cukup, jaga tekanan darah dan gula darah, serta hindari obat pereda nyeri berlebihan. Lakukan pemeriksaan fungsi ginjal secara berkala jika berisiko."
+  },
+  "Klinefelter Syndrome": {
+    "description": "Sindrom Klinefelter adalah kelainan genetik pada pria yang ditandai dengan adanya kromosom X tambahan (47,XXY). Kondisi ini dapat menyebabkan testis kecil, produksi sperma rendah, ginekomastia, dan tinggi badan berlebih. Gejala bervariasi dan sering baru terdeteksi saat dewasa.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Tidak dapat dicegah karena merupakan kelainan kromosom bawaan. Konsultasi genetik dan terapi hormon dapat membantu mengelola gejala."
+  },
+  "Liver Cancer": {
+    "description": "Kanker hati adalah pertumbuhan sel ganas di hati, sering dikaitkan dengan sirosis atau infeksi hepatitis B dan C. Gejalanya meliputi nyeri perut kanan atas, penurunan berat badan, kuning, dan pembengkakan perut. Deteksi dini meningkatkan peluang pengobatan.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Vaksinasi hepatitis B, hindari alkohol berlebihan, dan jaga berat badan sehat. Skrining rutin bagi penderita hepatitis kronis atau sirosis."
+  },
+  "Liver Disease": {
+    "description": "Penyakit hati mencakup berbagai kondisi yang memengaruhi fungsi hati, seperti perlemakan hati, hepatitis, sirosis, atau kanker hati. Gejala dapat berupa kelelahan, kulit menguning (jaundice), nyeri perut, dan pembengkakan. Penyebabnya beragam, termasuk infeksi virus, konsumsi alkohol berlebihan, obesitas, atau faktor genetik.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Terapkan pola makan sehat, batasi alkohol, vaksinasi hepatitis, dan hindari penggunaan obat sembarangan yang membebani hati."
+  },
+  "Lung Cancer": {
+    "description": "Kanker paru-paru adalah pertumbuhan sel ganas di paru-paru yang dapat menyebar ke organ lain. Gejala umum meliputi batuk terus-menerus, sesak napas, nyeri dada, dan batuk berdarah. Merokok merupakan faktor risiko utama, meskipun juga dapat terjadi pada non-perokok.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Hindari rokok dan asap rokok, jaga kualitas udara, dan lakukan pemeriksaan dini jika berisiko tinggi."
+  },
+  "Lyme Disease": {
+    "description": "Penyakit Lyme disebabkan oleh bakteri Borrelia yang ditularkan melalui gigitan kutu. Gejala awal sering berupa ruam melingkar (erythema migrans), demam, dan nyeri otot. Jika tidak ditangani, dapat memengaruhi sendi, jantung, dan sistem saraf.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Lindungi diri dari gigitan kutu dengan pakaian tertutup, repelen, dan periksa tubuh setelah berada di area berumput."
+  },
+  "Lymphoma": {
+    "description": "Limfoma adalah kanker yang menyerang sistem limfatik, termasuk kelenjar getah bening. Gejala khas meliputi pembengkakan kelenjar getah bening, demam, keringat malam, dan penurunan berat badan. Terdapat dua jenis utama: limfoma Hodgkin dan non-Hodgkin.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Meskipun penyebabnya belum sepenuhnya diketahui, menjaga sistem imun dan menghindari paparan bahan kimia berbahaya dapat membantu mengurangi risiko."
+  },
+  "Malaria": {
+    "description": "Malaria adalah penyakit menular yang disebabkan oleh parasit Plasmodium dan ditularkan melalui gigitan nyamuk Anopheles. Gejala meliputi demam tinggi, menggigil, sakit kepala, dan nyeri otot. Dapat menjadi berat jika tidak segera diobati.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Gunakan kelambu berinsektisida, obat nyamuk, dan hindari genangan air tempat nyamuk berkembang biak."
+  },
+  "Marfan Syndrome": {
+    "description": "Sindrom Marfan adalah kelainan genetik yang memengaruhi jaringan ikat, dengan ciri tubuh tinggi kurus, lengan dan kaki panjang, serta masalah pada jantung, mata, dan tulang. Kondisi ini disebabkan mutasi gen FBN1 dan dapat diturunkan. Komplikasi serius dapat terjadi pada aorta.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Tidak dapat dicegah, namun deteksi dini dan pemantauan rutin jantung dapat mencegah komplikasi berat."
+  },
+  "Measles": {
+    "description": "Campak adalah infeksi virus yang sangat menular dan ditandai dengan ruam merah, demam, batuk, dan mata merah. Virus menyebar melalui droplet udara. Komplikasi dapat berupa pneumonia, radang otak, atau kebutaan.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Imunisasi campak (MMR) secara rutin adalah cara paling efektif untuk mencegah."
+  },
+  "Melanoma": {
+    "description": "Melanoma adalah kanker kulit yang berasal dari sel melanosit penghasil pigmen. Ditandai dengan perubahan pada tahi lalat seperti ukuran, bentuk, warna, atau perdarahan. Risiko meningkat dengan paparan sinar ultraviolet berlebih.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Lindungi kulit dari sinar matahari, gunakan tabir surya, dan periksa perubahan kulit secara berkala."
+  },
+  "Migraine": {
+    "description": "Migrain adalah nyeri kepala berulang yang sering terasa berdenyut di satu sisi, disertai mual, muntah, dan kepekaan terhadap cahaya atau suara. Serangan dapat berlangsung beberapa jam hingga hari. Pemicunya bisa makanan, stres, atau perubahan hormon.",
+    "category": "Neurologis",
+    "prevention": "Kenali dan hindari pemicu, jaga pola tidur teratur, kelola stres, dan konsultasikan penggunaan obat pencegahan."
+  },
+  "Multiple Sclerosis": {
+    "description": "Sklerosis multipel adalah penyakit autoimun yang menyerang selubung mielin pada sistem saraf pusat. Gejala bervariasi, seperti kelemahan otot, kesemutan, gangguan penglihatan, dan keseimbangan. Perjalanan penyakit dapat berupa serangan dan remisi.",
+    "category": "Autoimun",
+    "prevention": "Tidak dapat dicegah sepenuhnya, namun gaya hidup sehat, vitamin D cukup, dan pengobatan imunomodulator dapat membantu mengelola kondisi."
+  },
+  "Mumps": {
+    "description": "Gondongan adalah infeksi virus yang menyebabkan pembengkakan kelenjar ludah di bawah telinga, disertai demam dan nyeri saat mengunyah. Menular melalui droplet dan kontak langsung. Komplikasi dapat berupa radang testis atau ovarium, serta meningitis.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Imunisasi MMR secara rutin efektif mencegah gondongan."
+  },
+  "Muscular Dystrophy": {
+    "description": "Distrofi otot adalah kelompok kelainan genetik yang menyebabkan kelemahan dan degenerasi otot secara progresif. Gejala meliputi kesulitan berjalan, jatuh sering, dan pembesaran otot betis. Jenis yang paling umum adalah Duchenne.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Tidak dapat dicegah, tetapi terapi fisik, obat-obatan, dan dukungan genetik dapat memperlambat progresivitas."
+  },
+  "Myocardial Infarction (Heart Attack)": {
+    "description": "Serangan jantung terjadi ketika aliran darah ke otot jantung terhenti mendadak, umumnya akibat penyumbatan arteri koroner oleh plak atau bekuan darah. Gejala khas meliputi nyeri dada seperti ditekan, sesak napas, dan rasa tidak nyaman yang menjalar ke lengan, leher, atau rahang. Kondisi ini merupakan kegawatdaruratan medis yang memerlukan penanganan segera untuk mencegah kerusakan otot jantung permanen.",
+    "category": "Kardiovaskular",
+    "prevention": "Terapkan pola makan sehat, rutin berolahraga, hindari merokok, dan kelola faktor risiko seperti hipertensi, diabetes, serta kolesterol tinggi."
+  },
+  "Obsessive-Compulsive Disorder (OCD)": {
+    "description": "Gangguan obsesif-kompulsif adalah kondisi kesehatan mental yang ditandai dengan pikiran berulang yang tidak diinginkan (obsesi) dan perilaku repetitif (kompulsi) untuk meredakan kecemasan. Penderita umumnya menyadari bahwa perilakunya berlebihan, namun sulit mengendalikannya tanpa bantuan profesional. Diagnosis dan penanganan harus dilakukan oleh ahli kesehatan mental.",
+    "category": "Kesehatan Mental",
+    "prevention": "Kelola stres dengan teknik relaksasi, jaga dukungan sosial yang positif, dan segera konsultasikan ke profesional kesehatan mental jika muncul gejala."
+  },
+  "Osteoarthritis": {
+    "description": "Osteoartritis adalah penyakit sendi degeneratif yang terjadi akibat kerusakan tulang rawan sendi, menyebabkan nyeri, kaku, dan keterbatasan gerak. Paling sering menyerang lutut, pinggul, dan tangan, terutama pada usia lanjut. Penyakit ini bersifat progresif namun dapat dikelola dengan terapi yang tepat.",
+    "category": "Muskuloskeletal",
+    "prevention": "Jaga berat badan ideal, rutin berolahraga ringan untuk memperkuat otot di sekitar sendi, dan hindari cedera sendi berulang."
+  },
+  "Osteomyelitis": {
+    "description": "Osteomielitis adalah infeksi pada tulang yang dapat disebabkan oleh bakteri, virus, atau jamur. Gejala meliputi nyeri tulang, demam, dan pembengkakan di area yang terinfeksi. Penanganan biasanya melibatkan antibiotik jangka panjang dan terkadang tindakan pembedahan.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Jaga kebersihan luka, segera obati infeksi kulit atau saluran kemih, dan rawat luka pascaoperasi dengan baik untuk mencegah infeksi."
+  },
+  "Osteoporosis": {
+    "description": "Osteoporosis adalah kondisi penurunan kepadatan tulang sehingga tulang menjadi rapuh dan mudah patah. Sering terjadi pada wanita pascamenopause, tetapi juga dapat menyerang pria dan usia muda. Penyakit ini sering tanpa gejala sampai terjadi fraktur.",
+    "category": "Muskuloskeletal",
+    "prevention": "Konsumsi cukup kalsium dan vitamin D, rutin berolahraga beban, dan hindari merokok serta konsumsi alkohol berlebihan."
+  },
+  "Otitis Media (Ear Infection)": {
+    "description": "Otitis media adalah infeksi atau peradangan pada telinga bagian tengah, sering terjadi pada anak-anak. Gejala meliputi nyeri telinga, demam, dan kadang keluarnya cairan dari telinga. Umumnya disebabkan oleh bakteri atau virus yang menyertai infeksi saluran napas atas.",
+    "category": "Mata & THT",
+    "prevention": "Jaga kebersihan telinga, hindari masuknya air kotor ke telinga, dan segera obati infeksi saluran napas atas untuk mencegah penyebaran."
+  },
+  "Ovarian Cancer": {
+    "description": "Kanker ovarium adalah keganasan yang tumbuh pada indung telur. Gejala awal sering tidak spesifik seperti kembung, nyeri panggul, atau cepat kenyang. Deteksi dini cukup menantang karena gejalanya mirip gangguan umum.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Lakukan pemeriksaan rutin bagi yang berisiko, kenali gejala mencurigakan, dan konsultasikan ke dokter jika memiliki riwayat keluarga kanker ovarium."
+  },
+  "Pancreatic Cancer": {
+    "description": "Kanker pankreas adalah kanker yang tumbuh di jaringan pankreas dan sering terlambat terdeteksi karena gejalanya tidak khas. Gejala dapat berupa sakit perut, penurunan berat badan, dan penyakit kuning. Faktor risiko meliputi merokok, diabetes, dan riwayat keluarga.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Hindari merokok, jaga pola makan sehat, dan kelola kondisi medis seperti diabetes untuk mengurangi risiko."
+  },
+  "Pancreatitis": {
+    "description": "Pankreatitis adalah peradangan pada pankreas yang dapat terjadi akut atau kronis. Gejala umum meliputi nyeri perut hebat yang menjalar ke punggung, mual, dan muntah. Penyebab tersering adalah batu empedu dan konsumsi alkohol berlebihan.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Batasi konsumsi alkohol, jaga pola makan rendah lemak, dan obati batu empedu jika ada untuk mencegah kekambuhan."
+  },
+  "Parkinson's Disease": {
+    "description": "Penyakit Parkinson adalah gangguan neurodegeneratif yang memengaruhi gerakan, ditandai dengan tremor, kekakuan otot, dan gangguan keseimbangan. Penyebabnya belum sepenuhnya diketahui, tetapi melibatkan penurunan dopamin di otak. Kondisi ini bersifat progresif dan memerlukan penanganan jangka panjang.",
+    "category": "Neurologis",
+    "prevention": "Belum ada pencegahan pasti, namun gaya hidup sehat, olahraga teratur, dan menghindari paparan racun dapat membantu mengurangi risiko."
+  },
+  "Pneumocystis Pneumonia (PCP)": {
+    "description": "Pneumonia Pneumocystis (PCP) adalah infeksi paru-paru yang disebabkan oleh jamur Pneumocystis jirovecii, sering terjadi pada individu dengan sistem kekebalan tubuh lemah, seperti penderita HIV/AIDS. Gejala meliputi sesak napas, batuk kering, dan demam. Kondisi ini memerlukan penanganan medis segera.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Bagi yang berisiko, konsultasikan dengan dokter tentang pencegahan dengan antibiotik profilaksis, dan jaga sistem imun dengan gaya hidup sehat."
+  },
+  "Pneumonia": {
+    "description": "Pneumonia adalah infeksi pada paru-paru yang menyebabkan kantong udara meradang dan terisi cairan atau nanah. Gejala umum meliputi batuk berdahak, demam, menggigil, dan kesulitan bernapas. Penyebabnya bisa bakteri, virus, atau jamur.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Vaksinasi pneumonia dan influenza, cuci tangan rutin, dan hindari merokok untuk menjaga kesehatan paru-paru."
+  },
+  "Pneumothorax": {
+    "description": "Pneumothorax adalah kondisi ketika udara masuk ke rongga pleura, yaitu ruang antara paru-paru dan dinding dada, sehingga paru-paru mengempis. Kondisi ini dapat terjadi secara spontan atau akibat trauma dada, dan gejalanya meliputi nyeri dada mendadak dan sesak napas. Penanganan medis segera diperlukan untuk mengeluarkan udara dan memulihkan fungsi paru.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Hindari trauma pada dada dan segera cari bantuan medis jika mengalami nyeri dada mendadak atau kesulitan bernapas, terutama setelah cedera."
+  },
+  "Polio": {
+    "description": "Polio adalah penyakit menular yang disebabkan oleh virus polio dan dapat menyerang sistem saraf, berpotensi menyebabkan kelumpuhan permanen. Virus ini menyebar terutama melalui kontak dengan air atau makanan yang terkontaminasi tinja penderita. Imunisasi polio yang lengkap merupakan langkah pencegahan paling efektif.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Pastikan anak mendapatkan imunisasi polio sesuai jadwal dan terapkan perilaku hidup bersih seperti mencuci tangan dengan sabun."
+  },
+  "Polycystic Ovary Syndrome (PCOS)": {
+    "description": "Sindrom ovarium polikistik (PCOS) adalah gangguan hormonal umum pada wanita usia reproduksi yang ditandai dengan siklus haid tidak teratur, kadar androgen tinggi, dan ovarium dengan banyak kista kecil. Kondisi ini dapat memengaruhi kesuburan dan meningkatkan risiko diabetes serta penyakit kardiovaskular. Diagnosis dan penanganan perlu dilakukan oleh dokter.",
+    "category": "Endokrin & Metabolik",
+    "prevention": "Menjaga berat badan ideal, pola makan seimbang, dan olahraga teratur dapat membantu mengurangi risiko dan mengelola gejala PCOS."
+  },
+  "Prader-Willi Syndrome": {
+    "description": "Sindrom Prader-Willi adalah kelainan genetik langka yang memengaruhi perkembangan dan ditandai dengan hipotonia (otot lemah) pada bayi, masalah makan, serta obsesi terhadap makanan yang dapat menyebabkan obesitas. Kondisi ini juga sering disertai keterlambatan perkembangan dan gangguan perilaku. Penanganan melibatkan terapi multidisiplin.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Tidak ada cara pencegahan spesifik karena kelainan genetik; deteksi dini dan intervensi medis serta terapi dapat membantu mengelola gejala dan meningkatkan kualitas hidup."
+  },
+  "Prostate Cancer": {
+    "description": "Kanker prostat adalah kanker yang tumbuh di kelenjar prostat pria, sering kali berkembang lambat dan pada tahap awal tidak menimbulkan gejala. Gejala dapat muncul saat kanker membesar, seperti sulit buang air kecil atau nyeri panggul. Deteksi dini melalui pemeriksaan PSA dan skrining dapat meningkatkan keberhasilan pengobatan.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Menjalani pola makan sehat, menjaga berat badan, dan berkonsultasi dengan dokter mengenai skrining prostat, terutama jika memiliki faktor risiko."
+  },
+  "Psoriasis": {
+    "description": "Psoriasis adalah penyakit autoimun kronis yang menyebabkan peradangan kulit, ditandai dengan bercak merah bersisik tebal dan gatal. Kondisi ini dapat dipicu oleh stres, infeksi, atau faktor lingkungan. Psoriasis tidak menular dan pengobatan bertujuan mengendalikan gejala.",
+    "category": "Autoimun",
+    "prevention": "Hindari pemicu seperti stres berlebih, jaga kelembapan kulit, dan konsultasikan dengan dokter untuk manajemen jangka panjang."
+  },
+  "Rabies": {
+    "description": "Rabies adalah penyakit virus akut yang menyerang sistem saraf pusat dan hampir selalu fatal jika gejala sudah muncul. Virus rabies ditularkan melalui gigitan atau cakaran hewan terinfeksi, seperti anjing, kucing, atau kelelawar. Vaksinasi rabies dan pencucian luka segera setelah paparan sangat penting.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Vaksinasi hewan peliharaan secara rutin, hindari kontak dengan hewan liar, dan segera cuci luka gigitan dengan sabun serta cari bantuan medis untuk vaksinasi."
+  },
+  "Rheumatoid Arthritis": {
+    "description": "Rheumatoid arthritis adalah penyakit autoimun yang menyebabkan peradangan kronis pada sendi, biasanya simetris, dan dapat merusak tulang serta sendi. Gejalanya meliputi nyeri, bengkak, dan kekakuan, terutama pada pagi hari. Penanganan dini dapat membantu mencegah kerusakan sendi lebih lanjut.",
+    "category": "Autoimun",
+    "prevention": "Tidak ada pencegahan pasti, tetapi menjaga gaya hidup sehat, berhenti merokok, dan deteksi dini dapat membantu mengelola kondisi."
+  },
+  "Rubella": {
+    "description": "Rubella, atau campak Jerman, adalah infeksi virus yang umumnya ringan pada anak-anak dan orang dewasa, ditandai dengan ruam merah dan demam ringan. Namun, infeksi pada ibu hamil dapat menyebabkan sindrom rubella kongenital yang serius pada bayi. Vaksinasi MMR sangat efektif untuk mencegah rubella.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Pastikan imunisasi MMR lengkap, terutama pada wanita sebelum kehamilan, dan hindari kontak dengan penderita rubella."
+  },
+  "Schizophrenia": {
+    "description": "Skizofrenia adalah gangguan mental kronis yang memengaruhi cara seseorang berpikir, merasa, dan berperilaku, ditandai dengan halusinasi, delusi, dan gangguan kognitif. Gejala biasanya muncul pada masa remaja akhir atau dewasa awal. Penanganan meliputi obat antipsikotik, terapi psikososial, dan dukungan keluarga.",
+    "category": "Kesehatan Mental",
+    "prevention": "Tidak dapat dicegah secara pasti, tetapi deteksi dini, pengelolaan stres, dan dukungan sosial dapat membantu mengurangi risiko kekambuhan."
+  },
+  "Scoliosis": {
+    "description": "Skoliosis adalah kelainan tulang belakang yang melengkung ke samping, sering kali tidak diketahui penyebabnya (idiotatik) dan dapat bervariasi dari ringan hingga berat. Kondisi ini dapat memengaruhi postur dan pada kasus berat dapat mengganggu fungsi paru. Pemeriksaan rutin dan penanganan ortopedi penting.",
+    "category": "Muskuloskeletal",
+    "prevention": "Meskipun tidak selalu dapat dicegah, postur yang baik, olahraga teratur, dan skrining dini pada anak-anak dapat membantu mendeteksi dan menangani skoliosis."
+  },
+  "Sepsis": {
+    "description": "Sepsis adalah respons tubuh yang berlebihan dan berbahaya terhadap infeksi, yang dapat menyebabkan kerusakan organ dan bahkan kematian jika tidak ditangani segera. Gejalanya meliputi demam, denyut jantung cepat, pernapasan cepat, dan kebingungan. Penanganan medis darurat dengan antibiotik dan cairan sangat penting.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Cegah infeksi dengan menjaga kebersihan, merawat luka dengan baik, dan segera cari bantuan medis jika mengalami infeksi yang memburuk."
+  },
+  "Sickle Cell Anemia": {
+    "description": "Sickle cell anemia adalah kelainan darah genetik yang menyebabkan sel darah merah berbentuk sabit, sehingga mudah pecah dan menyumbat aliran darah. Kondisi ini dapat menimbulkan nyeri, anemia, dan komplikasi pada organ. Diagnosis dan penanganan perlu dilakukan oleh dokter.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Karena bersifat genetik, pencegahan utama adalah skrining genetik sebelum menikah dan konsultasi genetik. Penanganan meliputi hidrasi cukup, hindari pemicu krisis, dan obat sesuai anjuran dokter."
+  },
+  "Sinusitis": {
+    "description": "Sinusitis adalah peradangan pada rongga sinus yang dapat disebabkan oleh infeksi virus, bakteri, atau alergi. Gejalanya meliputi hidung tersumbat, nyeri wajah, dan penurunan indra penciuman. Kondisi ini bisa akut atau kronis dan perlu evaluasi medis.",
+    "category": "Mata & THT",
+    "prevention": "Menjaga kebersihan hidung, menghindari alergen, dan menggunakan pelembab udara dapat membantu mencegah sinusitis. Jika gejala menetap, konsultasikan ke dokter."
+  },
+  "Sleep Apnea": {
+    "description": "Sleep apnea adalah gangguan tidur yang ditandai dengan henti napas berulang saat tidur, sehingga kualitas tidur menurun. Hal ini dapat menyebabkan kantuk berlebihan di siang hari dan meningkatkan risiko penyakit jantung. Diagnosis memerlukan pemeriksaan tidur.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Menjaga berat badan ideal, menghindari alkohol dan obat penenang sebelum tidur, serta tidur menyamping dapat mengurangi risiko. Penggunaan CPAP sesuai anjuran dokter sangat membantu."
+  },
+  "Spina Bifida": {
+    "description": "Spina bifida adalah cacat lahir akibat tulang belakang dan saraf tulang belakang tidak menutup sempurna selama perkembangan janin. Derajat keparahannya bervariasi, dari ringan hingga menyebabkan kelumpuhan dan masalah kandung kemih. Deteksi dini dan penanganan medis penting.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Konsumsi asam folat yang cukup sebelum dan selama kehamilan dapat mengurangi risiko spina bifida. Konsultasi genetik bagi keluarga dengan riwayat juga dianjurkan."
+  },
+  "Stroke": {
+    "description": "Stroke terjadi ketika pasokan darah ke bagian otak terganggu, baik karena sumbatan atau pecahnya pembuluh darah. Akibatnya, sel-sel otak kekurangan oksigen dan dapat mengalami kerusakan. Gejala meliputi kelemahan mendadak, bicara pelo, dan gangguan penglihatan.",
+    "category": "Kardiovaskular",
+    "prevention": "Mengontrol tekanan darah, kolesterol, dan gula darah, serta menghindari rokok dan alkohol dapat menurunkan risiko stroke. Segera cari bantuan medis jika muncul gejala stroke."
+  },
+  "Systemic Lupus Erythematosus (SLE)": {
+    "description": "Lupus eritematosus sistemik (SLE) adalah penyakit autoimun kronis yang dapat menyerang berbagai organ seperti kulit, sendi, ginjal, dan jantung. Gejalanya bervariasi, termasuk ruam wajah, nyeri sendi, dan kelelahan. Diagnosis dan pengobatan perlu dilakukan oleh dokter spesialis.",
+    "category": "Autoimun",
+    "prevention": "Tidak ada pencegahan pasti, namun menghindari pemicu seperti sinar UV berlebih dan stres dapat membantu mengendalikan gejala. Pengobatan rutin dan gaya hidup sehat sangat dianjurkan."
+  },
+  "Testicular Cancer": {
+    "description": "Kanker testis adalah kanker yang tumbuh di testis, umumnya menyerang pria muda. Gejalanya berupa benjolan atau pembengkakan pada testis, kadang disertai nyeri. Deteksi dini sangat meningkatkan peluang kesembuhan.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Melakukan pemeriksaan testis sendiri secara rutin dapat membantu deteksi dini. Konsultasi dokter jika menemukan benjolan atau perubahan."
+  },
+  "Tetanus": {
+    "description": "Tetanus adalah infeksi serius yang disebabkan oleh bakteri Clostridium tetani, biasanya melalui luka terbuka. Bakteri ini menghasilkan toksin yang menyebabkan kekakuan otot dan kejang. Tetanus dapat dicegah dengan vaksinasi.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Imunisasi tetanus sesuai jadwal dan perawatan luka yang bersih sangat penting. Hindari luka terbuka yang terkontaminasi tanah atau kotoran."
+  },
+  "Thyroid Cancer": {
+    "description": "Kanker tiroid adalah kanker yang tumbuh di kelenjar tiroid, sering ditandai dengan benjolan di leher. Gejala lain bisa berupa sulit menelan, suara serak, atau pembengkakan kelenjar getah bening. Diagnosis dan pengobatan memerlukan pemeriksaan medis.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Tidak ada cara pasti mencegah kanker tiroid, namun menghindari paparan radiasi berlebih dan menjaga pola makan sehat dapat membantu. Periksakan benjolan di leher ke dokter."
+  },
+  "Tonsillitis": {
+    "description": "Tonsilitis adalah peradangan pada amandel yang biasanya disebabkan oleh infeksi virus atau bakteri. Gejalanya meliputi nyeri tenggorokan, sulit menelan, dan demam. Kondisi ini umumnya sembuh sendiri, tetapi infeksi bakteri perlu antibiotik.",
+    "category": "Mata & THT",
+    "prevention": "Menjaga kebersihan tangan, menghindari berbagi alat makan, dan meningkatkan daya tahan tubuh dapat mencegah tonsilitis. Jika sering berulang, konsultasikan ke dokter."
+  },
+  "Tourette Syndrome": {
+    "description": "Sindrom Tourette adalah gangguan neurologis yang ditandai dengan tics, yaitu gerakan atau suara yang tidak terkendali dan berulang. Tics dapat berupa kedutan mata, gerakan kepala, atau mengeluarkan kata-kata. Kondisi ini biasanya muncul pada masa kanak-kanak.",
+    "category": "Neurologis",
+    "prevention": "Tidak ada pencegahan khusus, namun dukungan dan penanganan dini dapat membantu mengelola gejala. Terapi perilaku dan obat-obatan dapat mengurangi tics."
+  },
+  "Tuberculosis": {
+    "description": "Tuberkulosis (TB) adalah penyakit menular yang disebabkan oleh bakteri Mycobacterium tuberculosis, umumnya menyerang paru-paru. Gejalanya meliputi batuk berkepanjangan, demam, dan penurunan berat badan. Pengobatan TB memerlukan waktu lama dan harus tuntas.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Vaksinasi BCG pada bayi, menjaga ventilasi ruangan, dan menutup mulut saat batuk dapat mencegah penularan. Penderita TB harus menyelesaikan pengobatan secara teratur."
+  },
+  "Turner Syndrome": {
+    "description": "Turner Syndrome adalah kelainan genetik yang terjadi pada perempuan akibat hilangnya sebagian atau seluruh satu kromosom X. Kondisi ini dapat memengaruhi tinggi badan, perkembangan ovarium, serta kesehatan jantung dan ginjal. Diagnosis dan penatalaksanaan perlu dilakukan oleh dokter melalui pemeriksaan genetik dan pemantauan tumbuh kembang.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Turner Syndrome tidak dapat dicegah karena disebabkan oleh kelainan kromosom. Pemeriksaan kehamilan dan konsultasi genetik dapat membantu deteksi dini serta perencanaan perawatan yang tepat."
+  },
+  "Typhoid Fever": {
+    "description": "Typhoid Fever atau demam tifoid adalah infeksi bakteri Salmonella Typhi yang umumnya menular melalui makanan atau air yang terkontaminasi. Gejalanya dapat berupa demam berkepanjangan, lemas, sakit perut, dan gangguan pencernaan. Pemeriksaan dan pengobatan oleh tenaga medis diperlukan untuk memastikan penanganan yang sesuai.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Cuci tangan dengan sabun, konsumsi air minum yang aman, dan pastikan makanan diolah dengan higienis. Vaksinasi tifoid dapat dipertimbangkan sesuai anjuran dokter, terutama bagi kelompok berisiko."
+  },
+  "Ulcerative Colitis": {
+    "description": "Ulcerative Colitis adalah penyakit radang kronis pada usus besar yang dapat menimbulkan diare berdarah, nyeri perut, dan kelelahan. Penyebab pastinya belum sepenuhnya diketahui, namun diduga melibatkan faktor genetik, imun, dan lingkungan. Kondisi ini perlu dikelola oleh dokter spesialis melalui evaluasi dan terapi jangka panjang.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Tidak ada cara pasti untuk mencegah ulcerative colitis. Menjalani pola makan seimbang, mengelola stres, dan mengikuti anjuran dokter dapat membantu mengurangi kekambuhan dan menjaga kesehatan pencernaan."
+  },
+  "Urinary Tract Infection": {
+    "description": "Urinary Tract Infection atau infeksi saluran kemih adalah infeksi yang biasanya disebabkan oleh bakteri dan dapat mengenai kandung kemih, ureter, atau ginjal. Gejala umum meliputi nyeri saat berkemih, sering buang air kecil, dan rasa tidak nyaman di perut bagian bawah. Pemeriksaan medis diperlukan untuk memastikan diagnosis dan pengobatan yang tepat.",
+    "category": "Ginjal & Saluran Kemih",
+    "prevention": "Minum cukup air, jangan menahan buang air kecil, dan jaga kebersihan area kemih. Bagi perempuan, berkemih setelah hubungan seksual dapat membantu mengurangi risiko infeksi."
+  },
+  "Williams Syndrome": {
+    "description": "Williams Syndrome adalah kelainan genetik langka yang disebabkan oleh hilangnya sebagian kecil materi genetik pada kromosom 7. Kondisi ini dapat memengaruhi perkembangan, ciri wajah khas, serta kesehatan jantung dan pembuluh darah. Deteksi dini dan pendampingan medis multidisiplin penting untuk mendukung tumbuh kembang penderitanya.",
+    "category": "Genetik & Kelainan Bawaan",
+    "prevention": "Williams Syndrome tidak dapat dicegah karena merupakan kelainan genetik bawaan. Konsultasi genetik dan pemantauan kesehatan sejak dini dapat membantu penanganan serta dukungan perkembangan yang optimal."
+  },
+  "Zika Virus": {
+    "description": "Zika Virus adalah infeksi yang disebabkan oleh virus Zika dan umumnya menular melalui gigitan nyamuk Aedes. Gejala sering ringan, seperti demam, ruam, nyeri sendi, dan mata merah, tetapi infeksi pada kehamilan dapat meningkatkan risiko gangguan pada bayi. Pencegahan gigitan nyamuk dan konsultasi medis sangat penting, terutama bagi ibu hamil.",
+    "category": "Infeksi & Penyakit Menular",
+    "prevention": "Hindari gigitan nyamuk dengan menggunakan kelambu, pakaian tertutup, dan losion anti-nyamuk. Jaga kebersihan lingkungan untuk mengurangi tempat berkembang biak nyamuk serta hindari bepergian ke daerah wabah bila sedang hamil."
+  },
+  "Acne": {
+    "description": "Acne (jerawat) adalah kondisi kulit yang terjadi ketika folikel rambut tersumbat oleh minyak, sel kulit mati, dan bakteri, sehingga muncul komedo, papula, atau pustula. Kondisi ini umum dialami remaja dan dewasa muda, tetapi dapat memengaruhi usia berapa pun. Perawatan bervariasi dari produk topikal hingga obat resep, bergantung pada tingkat keparahan.",
+    "category": "Kulit",
+    "prevention": "Jaga kebersihan wajah dengan pembersih lembut, hindari memencet jerawat, dan gunakan produk nonkomedogenik; konsultasikan ke dokter jika jerawat berat atau meninggalkan bekas."
+  },
+  "Allergic Rhinitis": {
+    "description": "Allergic rhinitis atau rinitis alergi adalah peradangan pada hidung akibat reaksi sistem imun terhadap alergen seperti serbuk sari, debu, atau bulu hewan. Gejalanya dapat berupa bersin, hidung tersumbat, gatal, dan mata berair. Diagnosis dan penanganan sebaiknya dilakukan oleh tenaga kesehatan.",
+    "category": "Mata & THT",
+    "prevention": "Kurangi paparan alergen dengan menjaga kebersihan ruangan, menggunakan filter udara, dan menghindari pemicu yang diketahui; obat antihistamin atau kortikosteroid hidung dapat dipertimbangkan sesuai anjuran dokter."
+  },
+  "Alzheimer's Disease": {
+    "description": "Penyakit Alzheimer adalah gangguan neurodegeneratif progresif yang memengaruhi memori, kemampuan berpikir, dan perilaku. Perubahan patologis di otak dapat mulai bertahun-tahun sebelum gejala muncul. Diagnosis memerlukan evaluasi menyeluruh oleh tenaga kesehatan.",
+    "category": "Neurologis",
+    "prevention": "Meski tidak selalu dapat dicegah, menjaga gaya hidup aktif, pola makan seimbang, kontrol tekanan darah dan gula darah, serta stimulasi kognitif dapat membantu menurunkan risiko; konsultasi rutin penting bila ada keluhan memori."
+  },
+  "Anemia": {
+    "description": "Anemia adalah kondisi ketika jumlah sel darah merah atau kadar hemoglobin lebih rendah dari normal, sehingga tubuh kekurangan oksigen. Penyebabnya beragam, termasuk kekurangan zat besi, perdarahan, penyakit kronis, atau kelainan genetik. Gejala umum meliputi lemas, pucat, dan mudah lelah.",
+    "category": "Darah",
+    "prevention": "Konsumsi makanan kaya zat besi, vitamin B12, dan folat, serta tangani penyebab perdarahan atau penyakit dasar; pemeriksaan darah dapat membantu menentukan penyebab dan penanganan yang tepat."
+  },
+  "Anxiety Disorders": {
+    "description": "Gangguan kecemasan adalah kelompok kondisi kesehatan mental yang ditandai rasa cemas, khawatir, atau takut berlebihan yang sulit dikendalikan. Gejala dapat mencakup gelisah, jantung berdebar, sulit tidur, dan gangguan konsentrasi. Penanganan dapat berupa psikoterapi, perubahan gaya hidup, dan obat sesuai anjuran profesional.",
+    "category": "Kesehatan Mental",
+    "prevention": "Kelola stres dengan teknik relaksasi, tidur cukup, olahraga teratur, dan batasi kafein; cari bantuan profesional jika kecemasan mengganggu aktivitas sehari-hari."
+  },
+  "Appendicitis": {
+    "description": "Apendisitis adalah peradangan pada apendiks (umbai cacing) yang dapat menimbulkan nyeri perut, terutama di perut kanan bawah. Kondisi ini dapat berkembang menjadi infeksi serius jika tidak ditangani. Nyeri perut hebat atau menetap perlu segera dievaluasi medis.",
+    "category": "Pencernaan & Hati",
+    "prevention": "Tidak ada cara pasti untuk mencegah apendisitis, tetapi pola makan kaya serat dan hidrasi cukup mendukung kesehatan pencernaan; segera cari bantuan medis jika muncul nyeri perut hebat."
+  },
+  "Asthma": {
+    "description": "Asma adalah penyakit saluran napas kronis yang menyebabkan peradangan dan penyempitan saluran napas, ditandai mengi, sesak, dada terasa berat, dan batuk. Gejala dapat kambuh akibat alergen, aktivitas, infeksi, atau udara dingin. Penanganan bertujuan mengendalikan gejala dan mencegah serangan.",
+    "category": "Saluran Pernapasan",
+    "prevention": "Hindari pemicu seperti asap rokok dan alergen, gunakan inhaler sesuai anjuran, serta ikuti rencana aksi asma dari dokter; vaksinasi influenza juga dapat membantu mencegah kekambuhan."
+  },
+  "Atherosclerosis": {
+    "description": "Aterosklerosis adalah penumpukan plak lemak, kolesterol, dan zat lain di dinding arteri sehingga pembuluh darah menjadi kaku dan sempit. Kondisi ini dapat meningkatkan risiko penyakit jantung, stroke, dan gangguan sirkulasi. Faktor risiko meliputi tekanan darah tinggi, kolesterol tinggi, diabetes, dan merokok.",
+    "category": "Kardiovaskular",
+    "prevention": "Terapkan pola makan sehat, rutin berolahraga, jangan merokok, dan kontrol tekanan darah serta kolesterol; pemeriksaan kesehatan berkala membantu mendeteksi risiko lebih awal."
+  },
+  "Autism Spectrum Disorder (ASD)": {
+    "description": "Gangguan spektrum autisme (ASD) adalah kondisi perkembangan saraf yang memengaruhi cara seseorang berkomunikasi, berinteraksi sosial, dan berperilaku. Gejala dan tingkat dukungan yang dibutuhkan sangat bervariasi pada setiap individu. Deteksi dini dan intervensi terarah dapat membantu perkembangan dan kualitas hidup.",
+    "category": "Neurologis",
+    "prevention": "Penyebab ASD multifaktorial dan tidak dapat dicegah sepenuhnya, namun deteksi dini, stimulasi perkembangan, dan dukungan profesional dapat mengoptimalkan tumbuh kembang; konsultasikan ke tenaga kesehatan bila ada kekhawatiran perkembangan anak."
+  },
+  "Bipolar Disorder": {
+    "description": "Gangguan bipolar adalah kondisi kesehatan mental yang ditandai perubahan suasana hati ekstrem antara episode manik atau hipomanik dan depresi. Gejala dapat memengaruhi energi, tidur, aktivitas, dan pengambilan keputusan. Penanganan biasanya melibatkan obat penstabil suasana hati, psikoterapi, dan dukungan keluarga.",
+    "category": "Kesehatan Mental",
+    "prevention": "Jaga rutinitas tidur, kelola stres, dan patuhi rencana pengobatan; dukungan sosial dan pemantauan gejala dapat membantu mencegah kekambuhan."
+  },
+  "Bladder Cancer": {
+    "description": "Kanker kandung kemih adalah keganasan yang tumbuh dari jaringan kandung kemih, sering kali ditandai hematuria (darah dalam urine) yang tidak nyeri. Faktor risiko meliputi merokok, paparan bahan kimia industri, dan usia lanjut. Diagnosis dan penanganan harus dilakukan oleh tim medis.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Berhenti merokok, hindari paparan zat kimia berbahaya, dan konsumsi air cukup; segera periksakan diri jika terdapat darah dalam urine atau keluhan berkemih menetap."
+  },
+  "Brain Tumor": {
+    "description": "Tumor otak adalah pertumbuhan sel abnormal di dalam otak, yang dapat bersifat jinak atau ganas. Gejala bergantung pada lokasi dan ukuran, misalnya sakit kepala, kejang, gangguan penglihatan, atau perubahan fungsi saraf. Evaluasi medis seperti pencitraan diperlukan untuk memastikan diagnosis dan penanganan.",
+    "category": "Kanker & Onkologi",
+    "prevention": "Tidak ada cara pasti untuk mencegah tumor otak; hindari paparan radiasi berlebih yang tidak perlu dan konsultasikan segera ke dokter jika muncul gejala neurologis baru atau menetap."
+  }
+}

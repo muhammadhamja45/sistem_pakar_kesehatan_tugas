@@ -1,0 +1,23 @@
+# Secrets & artefak lokal — JANGAN commit kunci API apa pun.
+node_modules/
+.env
+.env.*
+!.env.example
+AKUN-LOKAL.md
+*.bak
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+
+# Log & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Tooling lokal
+.commandcode/

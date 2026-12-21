@@ -1,5 +1,5 @@
 // ============================================================================
-// Dev tool: deploy backend PakarSehat ke project Supabase lewat Management API.
+// Dev tool: deploy backend Aplikasi Kesehatan ke project Supabase lewat Management API.
 //
 // Melakukan, secara berurutan:
 //   1. Menjalankan supabase/01_schema.sql (tabel + RLS + realtime)

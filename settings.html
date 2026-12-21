@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pengaturan — PakarSehat</title>
+<title>Pengaturan — Aplikasi Kesehatan</title>
 <meta name="theme-color" content="#f4f2ec">
 <link rel="manifest" href="pwa/manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
@@ -14,7 +14,7 @@
 <script>
 (function () {
   try {
-    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var pref = localStorage.getItem("Aplikasi Kesehatan.theme") || "system";
     var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
   } catch (e) {}
@@ -105,7 +105,7 @@
       <div class="card-head"><h3>Tentang aplikasi</h3></div>
       <div class="card-body">
         <dl class="detail-list">
-          <div class="detail-row"><dt>Aplikasi</dt><dd>PakarSehat — Sistem Pakar Diagnosis Penyakit</dd></div>
+          <div class="detail-row"><dt>Aplikasi</dt><dd>Aplikasi Kesehatan — Sistem Pakar Diagnosis Penyakit</dd></div>
           <div class="detail-row"><dt>Versi mesin pakar</dt><dd class="mono" id="engine-version">–</dd></div>
           <div class="detail-row"><dt>Metode</dt><dd>Rule-based forward chaining + weighted certainty + prior profil pasien</dd></div>
           <div class="detail-row"><dt>Dataset</dt><dd>Kaggle — Disease Symptoms and Patient Profile Dataset</dd></div>

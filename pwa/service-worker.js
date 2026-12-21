@@ -1,10 +1,10 @@
 /* ============================================================================
-   PakarSehat — service-worker.js
+   Aplikasi Kesehatan — service-worker.js
    Offline shell + cache aset statis. Database Supabase, Realtime, dan Edge
    Functions AI selalu memerlukan internet dan tidak pernah di-cache.
    ============================================================================ */
 
-const VERSION = "pakarsehat-v2";
+const VERSION = "Aplikasi Kesehatan-v2";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 const OFFLINE_URL = "offline.html";

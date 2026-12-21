@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — expert-system.js
+   Aplikasi Kesehatan — expert-system.js
    Mesin inferensi: Rule-Based Expert System + Forward Chaining + Weighted
    Certainty Factor, dengan penyesuaian faktor profil pasien.
 

@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — ai-assistant.js
+   Aplikasi Kesehatan — ai-assistant.js
    Chat assistant: pilih Gemini / DeepSeek / Both, balasan berdampingan,
    riwayat tersimpan di Supabase, sinkronisasi realtime antar perangkat,
    dan konteks opsional dari riwayat diagnosis.
@@ -258,7 +258,7 @@
         },
       };
     } catch (err) {
-      console.warn("[PakarSehat] konteks diagnosis:", err.message);
+      console.warn("[Aplikasi Kesehatan] konteks diagnosis:", err.message);
     }
     renderContextHint();
   }
@@ -513,7 +513,7 @@
       try {
         await SB.updateConversationProvider(state.activeConversation.id, provider);
       } catch (err) {
-        console.warn("[PakarSehat] provider:", err.message);
+        console.warn("[Aplikasi Kesehatan] provider:", err.message);
       }
       var idx = state.conversations.findIndex(function (c) {
         return c.id === state.activeConversation.id;

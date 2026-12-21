@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — dashboard.js
+   Aplikasi Kesehatan — dashboard.js
    Ringkasan aktivitas: statistik, diagnosis terakhir, gejala tersering,
    riwayat terbaru, percakapan AI, dan status sinkronisasi realtime.
    ============================================================================ */

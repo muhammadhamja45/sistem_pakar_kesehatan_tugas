@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — diagnosis.js
+   Aplikasi Kesehatan — diagnosis.js
    Wizard diagnosis 3 langkah: profil pasien -> pilih gejala -> hasil sistem
    pakar + analisis Gemini/DeepSeek + perbandingan + simpan riwayat.
    ============================================================================ */
@@ -7,7 +7,7 @@
 (function () {
   "use strict";
 
-  var PATIENT_KEY = "pakarsehat.patient";
+  var PATIENT_KEY = "Aplikasi Kesehatan.patient";
 
   function emptyAIState() {
     return { status: "idle", text: "", error: null, model: null, at: null };
@@ -545,7 +545,7 @@
       gemini_analysis: gemini,
       deepseek_analysis: deepseek,
     }).catch(function (err) {
-      console.warn("[PakarSehat] gagal menyimpan analisis AI:", err.message);
+      console.warn("[Aplikasi Kesehatan] gagal menyimpan analisis AI:", err.message);
     });
   }
 

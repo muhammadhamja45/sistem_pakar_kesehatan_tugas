@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — symptoms.js
+   Aplikasi Kesehatan — symptoms.js
    Jelajah gejala: pencarian, filter kategori & status pilihan, kartu gejala,
    modal detail (deskripsi + penyakit terkait), dan pemilihan gejala.
    ============================================================================ */

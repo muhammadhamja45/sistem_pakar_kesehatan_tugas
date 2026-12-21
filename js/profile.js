@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — profile.js
+   Aplikasi Kesehatan — profile.js
    Profil pengguna: tampilan identitas, ubah nama, ubah password, info akun.
    ============================================================================ */
 

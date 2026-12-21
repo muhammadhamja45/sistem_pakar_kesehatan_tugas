@@ -1,4 +1,4 @@
-// Dev tool: server statis tanpa dependensi untuk menjalankan PakarSehat secara
+// Dev tool: server statis tanpa dependensi untuk menjalankan Aplikasi Kesehatan secara
 // lokal (mengirim header Service-Worker-Allowed agar PWA bisa diuji penuh).
 // Run: node tools/serve.js  ->  http://localhost:4173
 const http = require("http");
@@ -57,6 +57,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`PakarSehat dev server berjalan di http://localhost:${PORT}`);
+  console.log(`Aplikasi Kesehatan dev server berjalan di http://localhost:${PORT}`);
   console.log("Tekan Ctrl+C untuk berhenti.");
 });

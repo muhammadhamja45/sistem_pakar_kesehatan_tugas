@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — settings.js
+   Aplikasi Kesehatan — settings.js
    Pengaturan: tema (tersimpan lokal + preferensi akun), provider AI default,
    kelola sesi perangkat, dan informasi aplikasi.
    ============================================================================ */

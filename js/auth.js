@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — auth.js
+   Aplikasi Kesehatan — auth.js
    Supabase Auth: register, login, logout, lupa/reset password, update profil,
    guard halaman (require session / require admin) dan cache profil.
    ============================================================================ */
@@ -57,7 +57,7 @@
         var session = await getSession();
         if (!session) return null;
         var res = await SB.client.from("profiles").select("*").eq("id", session.user.id).maybeSingle();
-        if (res.error) console.warn("[PakarSehat] profil:", res.error.message);
+        if (res.error) console.warn("[Aplikasi Kesehatan] profil:", res.error.message);
         var profile =
           res.data ||
           {

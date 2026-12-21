@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — diseases.js
+   Aplikasi Kesehatan — diseases.js
    Jelajah penyakit: pencarian, filter kategori, urutan, kartu penyakit, dan
    modal detail (deskripsi, pencegahan, gejala terkait, profil pasien dataset).
    ============================================================================ */

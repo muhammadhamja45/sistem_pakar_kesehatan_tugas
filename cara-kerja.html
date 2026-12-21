@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cara Kerja &amp; Arsitektur — PakarSehat</title>
-<meta name="description" content="Penjelasan lengkap cara kerja PakarSehat: flowchart alur diagnosis, alur pemanggilan AI, pagar topik kesehatan, konsep sistem pakar forward chaining, dan detail teknis aplikasi.">
+<title>Cara Kerja &amp; Arsitektur — Aplikasi Kesehatan</title>
+<meta name="description" content="Penjelasan lengkap cara kerja Aplikasi Kesehatan: flowchart alur diagnosis, alur pemanggilan AI, pagar topik kesehatan, konsep sistem pakar forward chaining, dan detail teknis aplikasi.">
 <meta name="theme-color" content="#f4f2ec">
 <link rel="manifest" href="pwa/manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/icons/favicon-32.png">
@@ -15,7 +15,7 @@
 <script>
 (function () {
   try {
-    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var pref = localStorage.getItem("Aplikasi Kesehatan.theme") || "system";
     var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
   } catch (e) {}
@@ -30,7 +30,7 @@
     <a class="brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text">
-        <span class="brand-name">PakarSehat</span>
+        <span class="brand-name">Aplikasi Kesehatan</span>
         <span class="brand-sub">Dokumentasi Teknis</span>
       </span>
     </a>
@@ -49,7 +49,7 @@
 <main id="konten">
   <div class="section" style="padding-top:26px">
     <div class="docs-hero">
-      <h1>Cara Kerja PakarSehat</h1>
+      <h1>Cara Kerja Aplikasi Kesehatan</h1>
       <p>
         Halaman ini menjelaskan <strong>seluruh alur aplikasi</strong> — dari pemilihan gejala sampai analisis dua AI —
         lengkap dengan flowchart, lokasi file penting, konsep yang dipakai, dan detail teknisnya.
@@ -326,7 +326,7 @@
                   <div class="fn-title"><span class="fn-ico">🚫</span> Ditolak — tanpa memanggil provider</div>
                   <div class="fn-desc">
                     Balasan sopan: “Maaf, saya hanya dapat membantu topik kesehatan — gejala, penyakit, pencegahan, dan hasil
-                    sistem pakar PakarSehat…” — <strong>tanpa biaya token</strong>, dicatat ke <span class="mono">ai_usage_logs</span>
+                    sistem pakar Aplikasi Kesehatan…” — <strong>tanpa biaya token</strong>, dicatat ke <span class="mono">ai_usage_logs</span>
                     dengan <span class="mono">mode = "blocked"</span> + alasan.
                   </div>
                 </article>
@@ -604,7 +604,7 @@ Parameter mesin (js/config.js → ENGINE):
     { "role": "user", "content": "…12 pesan terakhir…" }
   ],
   "context": {
-    "app": "PakarSehat",
+    "app": "Aplikasi Kesehatan",
     "language": "id",
     "patient": { "age": 35, "gender": "male" },
     "last_diagnosis": {
@@ -785,7 +785,7 @@ Parameter mesin (js/config.js → ENGINE):
 </main>
 
 <footer class="landing-footer">
-  <div>© <span id="year"></span> PakarSehat · Halaman dokumentasi teknis (edukatif)</div>
+  <div>© <span id="year"></span> Aplikasi Kesehatan · Halaman dokumentasi teknis (edukatif)</div>
   <div>HTML5 · CSS3 · Vanilla JavaScript · Supabase · Gemini · DeepSeek</div>
 </footer>
 

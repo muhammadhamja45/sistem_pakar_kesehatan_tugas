@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "PakarSehat — Sistem Pakar Diagnosis Penyakit",
-  "short_name": "PakarSehat",
+  "name": "Aplikasi Kesehatan — Sistem Pakar Diagnosis Penyakit",
+  "short_name": "Aplikasi Kesehatan",
   "description": "Sistem pakar diagnosis penyakit berbasis gejala dengan forward chaining, dilengkapi analisis Gemini AI dan DeepSeek AI. Edukatif, bukan pengganti dokter.",
   "lang": "id",
   "dir": "ltr",

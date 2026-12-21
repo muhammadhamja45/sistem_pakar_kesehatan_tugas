@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — admin.js
+   Aplikasi Kesehatan — admin.js
    Admin panel: statistik, CRUD penyakit & gejala, editor relasi/bobot/rule,
    log penggunaan AI, dan workflow import dataset CSV di browser.
    ============================================================================ */

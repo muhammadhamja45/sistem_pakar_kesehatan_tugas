@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-10-06T12:00:00.000Z",
-  "note": "Katalog gejala terkurasi untuk basis pengetahuan PakarSehat. Nama 'name' dipakai sebagai kode unik di database dan harus sama persis dengan yang dirujuk symptom_map.json.",
+  "note": "Katalog gejala terkurasi untuk basis pengetahuan Aplikasi Kesehatan. Nama 'name' dipakai sebagai kode unik di database dan harus sama persis dengan yang dirujuk symptom_map.json.",
   "symptoms": [
     { "name": "Fever", "name_local": "Demam", "category": "Umum", "icon": "🤒", "description": "Peningkatan suhu tubuh di atas normal (umumnya ≥ 38°C) yang sering menjadi tanda respons tubuh terhadap infeksi atau peradangan. Dapat disertai menggigil, berkeringat, dan tidak enak badan." },
     { "name": "Fatigue", "name_local": "Kelelahan", "category": "Umum", "icon": "😴", "description": "Perasaan lelah, lemah, atau kurang energi yang berkepanjangan dan tidak membaik dengan istirahat biasa. Dapat menyertai banyak kondisi, mulai dari infeksi hingga gangguan metabolik." },

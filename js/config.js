@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — konfigurasi aplikasi (frontend)
+   Aplikasi Kesehatan — konfigurasi aplikasi (frontend)
    Hanya berisi publishable key Supabase. API key Gemini & DeepSeek TIDAK
    boleh berada di sini — keduanya disimpan sebagai Supabase Secrets dan
    diakses melalui Edge Functions.
@@ -9,7 +9,7 @@
   "use strict";
 
   window.APP_CONFIG = {
-    APP_NAME: "PakarSehat",
+    APP_NAME: "Aplikasi Kesehatan",
     APP_TAGLINE: "Sistem Pakar Diagnosis Penyakit",
     APP_DESCRIPTION:
       "Sistem pakar diagnosis penyakit berbasis gejala dengan mesin forward chaining, dilengkapi analisis Gemini AI dan DeepSeek AI.",

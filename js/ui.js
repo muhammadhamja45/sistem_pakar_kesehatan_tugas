@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — ui.js
+   Aplikasi Kesehatan — ui.js
    Design tokens helper: ikon SVG, toast, modal, loader, markdown renderer,
    tema terang/gelap, app shell (sidebar + topbar), util format & DOM.
    ============================================================================ */
@@ -596,8 +596,8 @@
 
   /* ------------------------------------------------------------------- tema */
 
-  var THEME_KEY = "pakarsehat.theme";
-  var PICKS_KEY = "pakarsehat.picks";
+  var THEME_KEY = "Aplikasi Kesehatan.theme";
+  var PICKS_KEY = "Aplikasi Kesehatan.picks";
 
   var picks = {
     get: function () {
@@ -894,7 +894,7 @@
         .register("pwa/service-worker.js", { scope: "./" })
         .catch(function () {
           return navigator.serviceWorker.register("pwa/service-worker.js").catch(function (err) {
-            console.warn("[PakarSehat] service worker tidak terdaftar:", err && err.message);
+            console.warn("[Aplikasi Kesehatan] service worker tidak terdaftar:", err && err.message);
           });
         });
     });

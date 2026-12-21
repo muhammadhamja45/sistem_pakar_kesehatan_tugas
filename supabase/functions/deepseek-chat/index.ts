@@ -1,5 +1,5 @@
 // ============================================================================
-// PakarSehat — Edge Function: deepseek-chat
+// Aplikasi Kesehatan — Edge Function: deepseek-chat
 // Proxy aman antara frontend dan DeepSeek API. API key hanya hidup di sini
 // sebagai Supabase Secret (DEEPSEEK_API_KEY). Fungsi ini:
 //   - memverifikasi JWT pengguna (verify_jwt = true)
@@ -36,7 +36,7 @@ const CORS_HEADERS: Record<string, string> = {
 };
 
 const REFUSAL_MESSAGE =
-  "Maaf, saya hanya dapat membantu topik kesehatan — gejala, penyakit, pencegahan, dan hasil sistem pakar PakarSehat. " +
+  "Maaf, saya hanya dapat membantu topik kesehatan — gejala, penyakit, pencegahan, dan hasil sistem pakar Aplikasi Kesehatan. " +
   "Silakan ajukan pertanyaan seputar gejala atau kondisi kesehatan Anda.";
 
 const OFF_TOPIC_RULES: Array<{ pattern: RegExp; label: string }> = [
@@ -159,7 +159,7 @@ function truncate(value: unknown, max: number): string {
 function contextBlock(context: Record<string, unknown> | null): string {
   if (!context) return "Tidak ada konteks diagnosis yang disertakan.";
   const lines: string[] = [];
-  lines.push(`Aplikasi: ${(context.app as string) ?? "PakarSehat"} — alat edukasi, bukan pengganti dokter.`);
+  lines.push(`Aplikasi: ${(context.app as string) ?? "Aplikasi Kesehatan"} — alat edukasi, bukan pengganti dokter.`);
 
   const patient = context.patient as Record<string, unknown> | null | undefined;
   if (patient) {

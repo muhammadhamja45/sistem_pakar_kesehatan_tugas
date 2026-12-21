@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — history.js
+   Aplikasi Kesehatan — history.js
    Riwayat diagnosis: daftar + pencarian + muat lebih banyak, modal detail
    lengkap (hasil pakar, gejala, profil, analisis AI, catatan), hapus, dan
    pembaruan realtime antar perangkat.

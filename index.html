@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PakarSehat — Sistem Pakar Diagnosis Penyakit</title>
+<title>Aplikasi Kesehatan — Sistem Pakar Diagnosis Penyakit</title>
 <meta name="description" content="Sistem pakar diagnosis penyakit berbasis gejala dengan forward chaining, dilengkapi analisis Gemini AI dan DeepSeek AI. Edukatif, bukan pengganti dokter.">
 <meta name="theme-color" content="#f4f2ec">
 <link rel="manifest" href="pwa/manifest.json">
@@ -15,7 +15,7 @@
 <script>
 (function () {
   try {
-    var pref = localStorage.getItem("pakarsehat.theme") || "system";
+    var pref = localStorage.getItem("Aplikasi Kesehatan.theme") || "system";
     var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
   } catch (e) {}
@@ -30,7 +30,7 @@
     <a class="brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text">
-        <span class="brand-name">PakarSehat</span>
+        <span class="brand-name">Aplikasi Kesehatan</span>
         <span class="brand-sub">Sistem Pakar Diagnosis</span>
       </span>
     </a>
@@ -50,7 +50,7 @@
       <span class="hero-badge">Rule-based expert system + Gemini AI + DeepSeek AI</span>
       <h1>Kenali kemungkinan kondisi kesehatan dari gejala yang Anda rasakan</h1>
       <p class="hero-lead">
-        PakarSehat mencocokkan gejala Anda dengan basis pengetahuan yang dibangun dari dataset
+        Aplikasi Kesehatan mencocokkan gejala Anda dengan basis pengetahuan yang dibangun dari dataset
         <em>Disease Symptoms and Patient Profile</em> menggunakan forward chaining, lalu
         menjelaskan hasilnya lewat analisis Gemini AI dan DeepSeek AI secara terpisah.
       </p>
@@ -198,7 +198,7 @@
 </main>
 
 <footer class="landing-footer">
-  <div>© <span id="year"></span> PakarSehat · Sistem Pakar Diagnosis Penyakit (edukatif)</div>
+  <div>© <span id="year"></span> Aplikasi Kesehatan · Sistem Pakar Diagnosis Penyakit (edukatif)</div>
   <div>HTML5 · CSS3 · JavaScript murni · Supabase · Gemini · DeepSeek</div>
 </footer>
 

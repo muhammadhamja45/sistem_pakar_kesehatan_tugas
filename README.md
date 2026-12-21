@@ -1,4 +1,4 @@
-# PakarSehat — Sistem Pakar Diagnosis Penyakit
+# Aplikasi Kesehatan — Sistem Pakar Diagnosis Penyakit
 
 Aplikasi web **Sistem Pakar Diagnosis Penyakit Berdasarkan Gejala** dengan tiga sumber analisis:
 
@@ -209,7 +209,7 @@ Trigger otomatis membuat `profiles` + `user_preferences` saat user baru mendafta
 
 ## 7. Authentication
 
-Menggunakan **Supabase Auth** (email + password): register, login, logout, lupa password (email tautan reset), reset password, dan ubah password dari halaman Profil. Sesi otomatis di-refresh dan tersimpan di `localStorage` dengan kunci `pakarsehat.auth`.
+Menggunakan **Supabase Auth** (email + password): register, login, logout, lupa password (email tautan reset), reset password, dan ubah password dari halaman Profil. Sesi otomatis di-refresh dan tersimpan di `localStorage` dengan kunci `Aplikasi Kesehatan.auth`.
 
 - Halaman terproteksi memanggil `Auth.requireSession()`; bila belum login → redirect `login.html?next=<halaman>`.
 - `Auth.requireAdmin()` melindungi `admin.html`.
@@ -286,7 +286,7 @@ Diminta secara eksplisit: Gemini dan DeepSeek **hanya boleh menjelaskan topik ke
 
 Pesan penolakan yang ditampilkan:
 
-> "Maaf, saya hanya dapat membantu topik kesehatan — gejala, penyakit, pencegahan, dan hasil sistem pakar PakarSehat. Silakan ajukan pertanyaan seputar gejala atau kondisi kesehatan Anda."
+> "Maaf, saya hanya dapat membantu topik kesehatan — gejala, penyakit, pencegahan, dan hasil sistem pakar Aplikasi Kesehatan. Silakan ajukan pertanyaan seputar gejala atau kondisi kesehatan Anda."
 
 Diuji dengan `node tools/test-topic-filter.js` (39 kasus: 22 pertanyaan kesehatan harus lolos, 15 permintaan non-kesehatan harus ditolak + konsistensi aturan antar kedua fungsi) dan uji live ke fungsi ter-deploy (analisis & chat tetap normal, penolakan bekerja di kedua provider).
 

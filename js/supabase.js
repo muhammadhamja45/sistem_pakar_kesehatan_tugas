@@ -1,5 +1,5 @@
 /* ============================================================================
-   PakarSehat — supabase.js
+   Aplikasi Kesehatan — supabase.js
    Inisialisasi Supabase client + lapisan akses data (knowledge base, riwayat
    diagnosis, percakapan AI, preferensi, admin, realtime, Edge Functions AI).
    ============================================================================ */
@@ -10,7 +10,7 @@
   var CFG = window.APP_CONFIG;
 
   if (!window.supabase || typeof window.supabase.createClient !== "function") {
-    console.error("[PakarSehat] supabase-js tidak termuat.");
+    console.error("[Aplikasi Kesehatan] supabase-js tidak termuat.");
     window.SB = null;
     return;
   }
@@ -20,7 +20,7 @@
       persistSession: true,
       autoRefreshToken: true,
       detectSessionInUrl: true,
-      storageKey: "pakarsehat.auth",
+      storageKey: "Aplikasi Kesehatan.auth",
     },
   });
 
@@ -120,7 +120,7 @@
         return { diagnosis_id: saved.id, symptom_id: sid };
       });
       var res = await client.from("diagnosis_symptoms").insert(links);
-      if (res.error) console.warn("[PakarSehat] gagal menyimpan relasi gejala:", res.error.message);
+      if (res.error) console.warn("[Aplikasi Kesehatan] gagal menyimpan relasi gejala:", res.error.message);
     }
     return saved;
   }
@@ -244,7 +244,7 @@
 
   async function touchConversation(id) {
     var res = await client.from("ai_conversations").update({ updated_at: new Date().toISOString() }).eq("id", id);
-    if (res.error) console.warn("[PakarSehat] touch conversation:", res.error.message);
+    if (res.error) console.warn("[Aplikasi Kesehatan] touch conversation:", res.error.message);
   }
 
   async function deleteConversation(id) {
